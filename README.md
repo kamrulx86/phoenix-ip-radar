@@ -8,7 +8,7 @@ Phoenix IP Radar collects four public threat-intelligence feeds, extracts global
 [![Threat Intel](https://img.shields.io/badge/Category-Threat%20Intelligence-red.svg)](#)
 [![Updated](https://img.shields.io/badge/Updates-2x%20daily%20randomized-green.svg)](#)
 
-> **Last refresh:** `2026-12-28 08:01 UTC`
+> **Last refresh:** `2026-12-28 08:02 UTC`
 > **Unique malicious IPv4:** **22753** (previous: 22753)
 > **Last change:** +0 / −0
 
