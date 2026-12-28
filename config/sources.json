@@ -1,0 +1,64 @@
+{
+  "project": "Phoenix IP Radar",
+  "repo": "phoenix-ip-radar",
+  "schedule_note": "Twice daily on the VPS via systemd timer: 03:00 UTC and 15:00 UTC, each with a random delay up to 2 hours.",
+  "sources": [
+    {
+      "id": "rasmuswiegman-public-lists",
+      "name": "rasmuswiegman/public_lists — firewall_blocklist",
+      "repo": "https://github.com/rasmuswiegman/public_lists",
+      "description": "Public firewall blocklist maintained by rasmuswiegman.",
+      "feed_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/rasmuswiegman/public_lists/refs/heads/main/firewall_blocklist.txt",
+          "format": "plain_ip_lines"
+        }
+      ]
+    },
+    {
+      "id": "csirt-knf-ai-offensive-panels",
+      "name": "CSIRT KNF CTI — ai-offensive-panels",
+      "repo": "https://github.com/CSIRTKNF/CTI/tree/main/ai-offensive-panels",
+      "description": "Current malicious infrastructure used by AI-assisted offensive panels (CSIRT KNF).",
+      "feed_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP",
+          "format": "plain_ip_lines"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP_PORT",
+          "format": "ip_port_lines"
+        }
+      ]
+    },
+    {
+      "id": "auss-knf-ioc-blocklist",
+      "name": "auss/knf-ioc-blocklist — knf-ai-panels",
+      "repo": "https://github.com/auss/knf-ioc-blocklist",
+      "description": "Daily IPv4 blocklist built by auss from the CSIRT KNF ai-offensive-panels feed (ports removed, public resolvers/Cloudflare/GitHub excluded upstream).",
+      "feed_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/auss/knf-ioc-blocklist/main/knf-ai-panels.txt",
+          "format": "plain_ip_lines"
+        }
+      ]
+    },
+    {
+      "id": "dominion2-reverse-engineering-iocs",
+      "name": "dominion2/reverse-engineering-and-malware-analysis — iocs",
+      "repo": "https://github.com/dominion2/reverse-engineering-and-malware-analysis/tree/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs",
+      "description": "Malware analysis IOC dataset: indicators.csv and active IOCs from Agentic Offensive Frameworks.",
+      "feed_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/dominion2/reverse-engineering-and-malware-analysis/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs/indicators.csv",
+          "format": "dominion_indicators_csv"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dominion2/reverse-engineering-and-malware-analysis/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs/Agentic_Offensive_Frameworks/all_agentic_offensive_frameworks_active_iocs.csv",
+          "format": "csv_column_ip",
+          "column": "IP_Address"
+        }
+      ]
+    }
+  ]
+}

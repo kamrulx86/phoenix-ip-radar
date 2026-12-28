@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-12-28T08:01:47Z",
+  "added_count": 0,
+  "removed_count": 0,
+  "current_total": 22753,
+  "previous_total": 22753,
+  "added_file": "data/new_ips.txt",
+  "removed_file": "data/removed_ips.txt",
+  "by_source": {
+    "rasmuswiegman-public-lists": {
+      "added": 0,
+      "removed": 0,
+      "total": 9565
+    },
+    "csirt-knf-ai-offensive-panels": {
+      "added": 0,
+      "removed": 0,
+      "total": 7403
+    },
+    "auss-knf-ioc-blocklist": {
+      "added": 0,
+      "removed": 0,
+      "total": 19906
+    },
+    "dominion2-reverse-engineering-iocs": {
+      "added": 0,
+      "removed": 0,
+      "total": 1594
+    }
+  }
+}

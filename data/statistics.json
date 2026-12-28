@@ -1,0 +1,188 @@
+{
+  "project": "Phoenix IP Radar",
+  "repo": "https://github.com/kamrulx86/phoenix-ip-radar",
+  "generated_at_utc": "2026-12-28T08:01:47Z",
+  "total_unique_ipv4": 22753,
+  "previous_total_unique_ipv4": 22753,
+  "added_count": 0,
+  "removed_count": 0,
+  "allowlist_entries": 14,
+  "sources": [
+    {
+      "id": "rasmuswiegman-public-lists",
+      "name": "rasmuswiegman/public_lists \u2014 firewall_blocklist",
+      "repo": "https://github.com/rasmuswiegman/public_lists",
+      "description": "Public firewall blocklist maintained by rasmuswiegman.",
+      "status": "ok",
+      "fallback_used": false,
+      "unique_ips": 9565,
+      "raw_items": 9565,
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/rasmuswiegman/public_lists/refs/heads/main/firewall_blocklist.txt",
+          "format": "plain_ip_lines",
+          "bytes": 136118,
+          "sha256": "7464dcdfd7d7777969613360b3c57f716349987c6ca024cf55e9238e3369230d",
+          "extracted_urls": 9565,
+          "status": "ok"
+        }
+      ],
+      "error": null,
+      "added": 0,
+      "removed": 0,
+      "previous_unique_ips": 9565
+    },
+    {
+      "id": "csirt-knf-ai-offensive-panels",
+      "name": "CSIRT KNF CTI \u2014 ai-offensive-panels",
+      "repo": "https://github.com/CSIRTKNF/CTI/tree/main/ai-offensive-panels",
+      "description": "Current malicious infrastructure used by AI-assisted offensive panels (CSIRT KNF).",
+      "status": "ok",
+      "fallback_used": false,
+      "unique_ips": 7403,
+      "raw_items": 15337,
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP",
+          "format": "plain_ip_lines",
+          "bytes": 105537,
+          "sha256": "809933884f574ccbb3cb1e80ca041d73956e6c880b30dc04e09302dbe998ca9d",
+          "extracted_urls": 7403,
+          "status": "ok"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP_PORT",
+          "format": "ip_port_lines",
+          "bytes": 149528,
+          "sha256": "6c104cf98554ce5651513e5329f9e4e361513e88e3375b72ee26b9463c353d09",
+          "extracted_urls": 7403,
+          "status": "ok"
+        }
+      ],
+      "error": null,
+      "added": 0,
+      "removed": 0,
+      "previous_unique_ips": 7403
+    },
+    {
+      "id": "auss-knf-ioc-blocklist",
+      "name": "auss/knf-ioc-blocklist \u2014 knf-ai-panels",
+      "repo": "https://github.com/auss/knf-ioc-blocklist",
+      "description": "Daily IPv4 blocklist built by auss from the CSIRT KNF ai-offensive-panels feed (ports removed, public resolvers/Cloudflare/GitHub excluded upstream).",
+      "status": "ok",
+      "fallback_used": false,
+      "unique_ips": 19906,
+      "raw_items": 19907,
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/auss/knf-ioc-blocklist/main/knf-ai-panels.txt",
+          "format": "plain_ip_lines",
+          "bytes": 282833,
+          "sha256": "26264003f95fe2ac03154f763aa7db052285feee6bfe519054770a20af49e636",
+          "extracted_urls": 19906,
+          "status": "ok"
+        }
+      ],
+      "error": null,
+      "added": 0,
+      "removed": 0,
+      "previous_unique_ips": 19906
+    },
+    {
+      "id": "dominion2-reverse-engineering-iocs",
+      "name": "dominion2/reverse-engineering-and-malware-analysis \u2014 iocs",
+      "repo": "https://github.com/dominion2/reverse-engineering-and-malware-analysis/tree/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs",
+      "description": "Malware analysis IOC dataset: indicators.csv and active IOCs from Agentic Offensive Frameworks.",
+      "status": "ok",
+      "fallback_used": false,
+      "unique_ips": 1594,
+      "raw_items": 3441,
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/dominion2/reverse-engineering-and-malware-analysis/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs/indicators.csv",
+          "format": "dominion_indicators_csv",
+          "bytes": 147267,
+          "sha256": "0e30f5d441f81ee75ada14f58fb2f241079b993e4c700d2692ca50bf723b5e5a",
+          "extracted_urls": 52,
+          "status": "ok"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dominion2/reverse-engineering-and-malware-analysis/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs/Agentic_Offensive_Frameworks/all_agentic_offensive_frameworks_active_iocs.csv",
+          "format": "csv_column_ip",
+          "bytes": 599330,
+          "sha256": "787df931e4b21f6e6b6ab2db547b4ced350cacffad288264b47520902ff148b9",
+          "extracted_urls": 1543,
+          "status": "ok"
+        }
+      ],
+      "error": null,
+      "added": 0,
+      "removed": 0,
+      "previous_unique_ips": 1594
+    }
+  ],
+  "source_overlap": {
+    "rasmuswiegman-public-lists": {
+      "rasmuswiegman-public-lists": 9565,
+      "csirt-knf-ai-offensive-panels": 3174,
+      "auss-knf-ioc-blocklist": 7006,
+      "dominion2-reverse-engineering-iocs": 285
+    },
+    "csirt-knf-ai-offensive-panels": {
+      "rasmuswiegman-public-lists": 3174,
+      "csirt-knf-ai-offensive-panels": 7403,
+      "auss-knf-ioc-blocklist": 7380,
+      "dominion2-reverse-engineering-iocs": 579
+    },
+    "auss-knf-ioc-blocklist": {
+      "rasmuswiegman-public-lists": 7006,
+      "csirt-knf-ai-offensive-panels": 7380,
+      "auss-knf-ioc-blocklist": 19906,
+      "dominion2-reverse-engineering-iocs": 1260
+    },
+    "dominion2-reverse-engineering-iocs": {
+      "rasmuswiegman-public-lists": 285,
+      "csirt-knf-ai-offensive-panels": 579,
+      "auss-knf-ioc-blocklist": 1260,
+      "dominion2-reverse-engineering-iocs": 1594
+    }
+  },
+  "files": {
+    "data/malicious_ipv4.txt": {
+      "lines": 22753,
+      "bytes": 323854,
+      "sha256": "acaa768625627a782057ae1008d9d58151927f0dce433c7191e7f18352461933"
+    },
+    "data/malicious_ipv4_cidr.txt": {
+      "lines": 22753,
+      "bytes": 392113,
+      "sha256": "d1a6763ccac496049912f4c3520103f5a5f73c56393c96d972590e769b8f0fdd"
+    },
+    "data/malicious_ipv4.csv": {
+      "lines": 22754,
+      "bytes": 1363357,
+      "sha256": "69762cbcabf623e7116a32d395243f1f2ddc963012d8b796af68a2176e57d0e5"
+    },
+    "data/new_ips.txt": {
+      "lines": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "data/removed_ips.txt": {
+      "lines": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "data/source_overlap.csv": {
+      "lines": 5,
+      "bytes": 317,
+      "sha256": "25b8c2e12a8a9e80d16cce4bd5f183aa8713627a706cb13875ec03013165d12e"
+    }
+  },
+  "files_list": [
+    "data/new_ips.txt",
+    "data/removed_ips.txt"
+  ],
+  "schedule": "Twice daily at 03:00 UTC and 15:00 UTC with a random delay up to 2 hours (VPS systemd timer).",
+  "data_policy": "Only globally routable IPv4 addresses. Private, loopback, reserved, documentation and allowlisted addresses are excluded. Upstream sources retain their own licenses and terms."
+}

@@ -1,0 +1,3 @@
+# Private allowlist lives outside the public repository at:
+#   /etc/phoenix-ip-radar/allowlist.txt
+# Put your own infrastructure / never-block IPs there. Do not commit real IPs.

@@ -1,0 +1,13 @@
+[Unit]
+Description=Run Phoenix IP Radar twice daily with a randomized delay
+
+[Timer]
+OnCalendar=*-*-* 03:00:00 UTC
+OnCalendar=*-*-* 15:00:00 UTC
+RandomizedDelaySec=7200
+AccuracySec=1min
+Persistent=true
+Unit=phoenix-ip-radar.service
+
+[Install]
+WantedBy=timers.target

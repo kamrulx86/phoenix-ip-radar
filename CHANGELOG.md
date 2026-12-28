@@ -1,0 +1,26 @@
+# Changelog
+
+All notable automated updates from Phoenix IP Radar. Newest first. Times are UTC.
+
+---
+
+## 2026-12-28 08:01 UTC — +0 / −0
+
+- Total unique malicious IPv4: **22753**
+- Added: **0** · Removed: **0**
+- Source counts: `rasmuswiegman-public-lists`=9565, `csirt-knf-ai-offensive-panels`=7403, `auss-knf-ioc-blocklist`=19906, `dominion2-reverse-engineering-iocs`=1594
+- Feeds: `data/malicious_ipv4.txt`, `data/malicious_ipv4_cidr.txt`, `data/malicious_ipv4.csv`, `data/statistics.json`
+
+## 2026-12-28 07:35 UTC — +0 / −0
+
+- Total unique malicious IPv4: **22753**
+- Added: **0** · Removed: **0**
+- Source counts: `rasmuswiegman-public-lists`=9565, `csirt-knf-ai-offensive-panels`=7403, `auss-knf-ioc-blocklist`=19906, `dominion2-reverse-engineering-iocs`=1594
+- Feeds: `data/malicious_ipv4.txt`, `data/malicious_ipv4_cidr.txt`, `data/malicious_ipv4.csv`, `data/statistics.json`
+
+## 2026-12-28 07:34 UTC — +22753 / −0
+
+- Total unique malicious IPv4: **22753**
+- Added: **22753** · Removed: **0**
+- Source counts: `rasmuswiegman-public-lists`=9565, `csirt-knf-ai-offensive-panels`=7403, `auss-knf-ioc-blocklist`=19906, `dominion2-reverse-engineering-iocs`=1594
+- Feeds: `data/malicious_ipv4.txt`, `data/malicious_ipv4_cidr.txt`, `data/malicious_ipv4.csv`, `data/statistics.json`

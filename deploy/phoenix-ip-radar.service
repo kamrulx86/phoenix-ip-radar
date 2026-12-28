@@ -1,0 +1,13 @@
+[Unit]
+Description=Phoenix IP Radar — refresh malicious IP intelligence and publish to GitHub
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/phoenix-ip-radar
+ExecStart=/usr/bin/python3 /opt/phoenix-ip-radar/scripts/update.py --push
+User=root
+Environment=PYTHONUNBUFFERED=1
+Nice=10
+TimeoutStartSec=600
