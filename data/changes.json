@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-28T15:06:40Z",
-  "added_count": 261,
+  "generated_at_utc": "2026-12-29T04:15:34Z",
+  "added_count": 0,
   "removed_count": 0,
   "current_total": 23014,
-  "previous_total": 22753,
+  "previous_total": 23014,
   "added_file": "data/new_ips.txt",
   "removed_file": "data/removed_ips.txt",
   "by_source": {
@@ -13,14 +13,14 @@
       "total": 9565
     },
     "csirt-knf-ai-offensive-panels": {
-      "added": 372,
-      "removed": 432,
+      "added": 0,
+      "removed": 0,
       "total": 7343
     },
     "auss-knf-ioc-blocklist": {
-      "added": 0,
+      "added": 282,
       "removed": 0,
-      "total": 19906
+      "total": 20188
     },
     "dominion2-reverse-engineering-iocs": {
       "added": 0,
