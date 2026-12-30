@@ -4,6 +4,13 @@ All notable automated updates from Phoenix IP Radar. Newest first. Times are UTC
 
 ---
 
+## 2026-12-30 15:06 UTC — +277 / −1
+
+- Total unique malicious IPv4: **23632**
+- Added: **277** · Removed: **1**
+- Source counts: `rasmuswiegman-public-lists`=9565, `csirt-knf-ai-offensive-panels`=7361, `auss-knf-ioc-blocklist`=20536, `dominion2-reverse-engineering-iocs`=1594
+- Feeds: `data/malicious_ipv4.txt`, `data/malicious_ipv4_cidr.txt`, `data/malicious_ipv4.csv`, `data/statistics.json`
+
 ## 2026-12-30 04:27 UTC — +0 / −0
 
 - Total unique malicious IPv4: **23356**

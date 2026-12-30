@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-30T04:27:32Z",
-  "added_count": 0,
-  "removed_count": 0,
-  "current_total": 23356,
+  "generated_at_utc": "2026-12-30T15:06:11Z",
+  "added_count": 277,
+  "removed_count": 1,
+  "current_total": 23632,
   "previous_total": 23356,
   "added_file": "data/new_ips.txt",
   "removed_file": "data/removed_ips.txt",
@@ -13,12 +13,12 @@
       "total": 9565
     },
     "csirt-knf-ai-offensive-panels": {
-      "added": 0,
-      "removed": 0,
-      "total": 7318
+      "added": 427,
+      "removed": 384,
+      "total": 7361
     },
     "auss-knf-ioc-blocklist": {
-      "added": 348,
+      "added": 0,
       "removed": 0,
       "total": 20536
     },
