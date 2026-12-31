@@ -1,11 +1,11 @@
 {
   "project": "Phoenix IP Radar",
   "repo": "https://github.com/kamrulx86/phoenix-ip-radar",
-  "generated_at_utc": "2026-12-31T03:36:16Z",
-  "total_unique_ipv4": 23632,
+  "generated_at_utc": "2026-12-31T16:57:26Z",
+  "total_unique_ipv4": 24006,
   "previous_total_unique_ipv4": 23632,
-  "added_count": 0,
-  "removed_count": 0,
+  "added_count": 376,
+  "removed_count": 2,
   "allowlist_entries": 14,
   "sources": [
     {
@@ -39,29 +39,29 @@
       "description": "Current malicious infrastructure used by AI-assisted offensive panels (CSIRT KNF).",
       "status": "ok",
       "fallback_used": false,
-      "unique_ips": 7361,
-      "raw_items": 15269,
+      "unique_ips": 7545,
+      "raw_items": 15667,
       "files": [
         {
           "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP",
           "format": "plain_ip_lines",
-          "bytes": 105127,
-          "sha256": "97b5773c04ce25417e7229cd971f04c9533bbdec5288e8b42567a951dc236b21",
-          "extracted_urls": 7361,
+          "bytes": 107754,
+          "sha256": "386c4a8a27720aa90730accb00ddb5f368fb06042cea77b8d7c1215d5f4b959f",
+          "extracted_urls": 7545,
           "status": "ok"
         },
         {
           "url": "https://raw.githubusercontent.com/CSIRTKNF/CTI/main/ai-offensive-panels/Current/IP_PORT",
           "format": "ip_port_lines",
-          "bytes": 149236,
-          "sha256": "ba1e61bec5bdedff591a859ba4b52e7c7c1453dd1ad3c41aee54b72a06266e55",
-          "extracted_urls": 7361,
+          "bytes": 153333,
+          "sha256": "ac49f2ddde57ad33f56e1bebcb2a899ce5de1f86dd63bf66e2511d354f155d40",
+          "extracted_urls": 7545,
           "status": "ok"
         }
       ],
       "error": null,
-      "added": 0,
-      "removed": 0,
+      "added": 558,
+      "removed": 374,
       "previous_unique_ips": 7361
     },
     {
@@ -84,9 +84,9 @@
         }
       ],
       "error": null,
-      "added": 285,
+      "added": 0,
       "removed": 0,
-      "previous_unique_ips": 20536
+      "previous_unique_ips": 20821
     },
     {
       "id": "dominion2-reverse-engineering-iocs",
@@ -124,59 +124,59 @@
   "source_overlap": {
     "rasmuswiegman-public-lists": {
       "rasmuswiegman-public-lists": 9565,
-      "csirt-knf-ai-offensive-panels": 3134,
+      "csirt-knf-ai-offensive-panels": 3132,
       "auss-knf-ioc-blocklist": 7019,
       "dominion2-reverse-engineering-iocs": 285
     },
     "csirt-knf-ai-offensive-panels": {
-      "rasmuswiegman-public-lists": 3134,
-      "csirt-knf-ai-offensive-panels": 7361,
-      "auss-knf-ioc-blocklist": 7337,
-      "dominion2-reverse-engineering-iocs": 464
+      "rasmuswiegman-public-lists": 3132,
+      "csirt-knf-ai-offensive-panels": 7545,
+      "auss-knf-ioc-blocklist": 7144,
+      "dominion2-reverse-engineering-iocs": 453
     },
     "auss-knf-ioc-blocklist": {
       "rasmuswiegman-public-lists": 7019,
-      "csirt-knf-ai-offensive-panels": 7337,
+      "csirt-knf-ai-offensive-panels": 7144,
       "auss-knf-ioc-blocklist": 20821,
       "dominion2-reverse-engineering-iocs": 1286
     },
     "dominion2-reverse-engineering-iocs": {
       "rasmuswiegman-public-lists": 285,
-      "csirt-knf-ai-offensive-panels": 464,
+      "csirt-knf-ai-offensive-panels": 453,
       "auss-knf-ioc-blocklist": 1286,
       "dominion2-reverse-engineering-iocs": 1594
     }
   },
   "files": {
     "data/malicious_ipv4.txt": {
-      "lines": 23632,
-      "bytes": 336458,
-      "sha256": "efe81578fc17d1d7aa0b0d1bd968d0c414b6257d37f3eabdbdd2529ea05af117"
+      "lines": 24006,
+      "bytes": 341846,
+      "sha256": "c0637e0b6896b1962dd2449b0fa585d6b661f5334fb9a94de426fe0f6bfffc28"
     },
     "data/malicious_ipv4_cidr.txt": {
-      "lines": 23632,
-      "bytes": 407354,
-      "sha256": "e944b39f1934115afa49e8cace962dd13d0b1d6f59058856e724056f17ee7f9a"
+      "lines": 24006,
+      "bytes": 413864,
+      "sha256": "06ffd481e11091683aeafc9be39b37eabb38c6da7f846e072feaa8ca29e94306"
     },
     "data/malicious_ipv4.csv": {
-      "lines": 23633,
-      "bytes": 1397504,
-      "sha256": "d8f01890c1ef8b760c16d4d50a91009c743d70f9411869175080dbdcab1f6dff"
+      "lines": 24007,
+      "bytes": 1409160,
+      "sha256": "47c2415a76d4aa62d80839c7d26afb210489ae575db006d870f1f365ac24d5ca"
     },
     "data/new_ips.txt": {
-      "lines": 0,
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "lines": 376,
+      "bytes": 5415,
+      "sha256": "2a516211f4b5e29900e5323ec9d3310f87e5fd38ad78113d1d82e570cf9858fc"
     },
     "data/removed_ips.txt": {
-      "lines": 0,
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "lines": 2,
+      "bytes": 27,
+      "sha256": "797dd1f333d36ff4e1fe9e88247980d7f60b5edf2961c45242ef46cc38321d99"
     },
     "data/source_overlap.csv": {
       "lines": 5,
       "bytes": 317,
-      "sha256": "0681cbc2f974aa4f214c876652ffd42a2c85248112d96c89b6025a8d510f64b4"
+      "sha256": "5e51021637f6f3166c0796737c473add05d7d92ffe12ea75541a22df75fcfbeb"
     }
   },
   "files_list": [

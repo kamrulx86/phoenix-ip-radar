@@ -1,5 +1,5 @@
 source_id,rasmuswiegman-public-lists,csirt-knf-ai-offensive-panels,auss-knf-ioc-blocklist,dominion2-reverse-engineering-iocs
-rasmuswiegman-public-lists,9565,3134,7019,285
-csirt-knf-ai-offensive-panels,3134,7361,7337,464
-auss-knf-ioc-blocklist,7019,7337,20821,1286
-dominion2-reverse-engineering-iocs,285,464,1286,1594
+rasmuswiegman-public-lists,9565,3132,7019,285
+csirt-knf-ai-offensive-panels,3132,7545,7144,453
+auss-knf-ioc-blocklist,7019,7144,20821,1286
+dominion2-reverse-engineering-iocs,285,453,1286,1594

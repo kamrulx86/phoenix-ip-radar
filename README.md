@@ -8,9 +8,9 @@ Phoenix IP Radar collects four public threat-intelligence feeds, extracts global
 [![Threat Intel](https://img.shields.io/badge/Category-Threat%20Intelligence-red.svg)](#)
 [![Updated](https://img.shields.io/badge/Updates-2x%20daily%20randomized-green.svg)](#)
 
-> **Last refresh:** `2026-12-31 03:36 UTC`
-> **Unique malicious IPv4:** **23632** (previous: 23632)
-> **Last change:** +0 / −0
+> **Last refresh:** `2026-12-31 16:57 UTC`
+> **Unique malicious IPv4:** **24006** (previous: 23632)
+> **Last change:** +376 / −2
 
 ## Why this project exists
 
@@ -29,8 +29,8 @@ SOC teams often need a clean blocklist *right now*. Public feeds are useful, but
 | Source ID | Upstream source | Status | Unique IPs | Last change |
 |---|---|---|---:|---:|
 | `rasmuswiegman-public-lists` | [rasmuswiegman/public_lists — firewall_blocklist](https://github.com/rasmuswiegman/public_lists) | ok | 9565 | +0 / −0 |
-| `csirt-knf-ai-offensive-panels` | [CSIRT KNF CTI — ai-offensive-panels](https://github.com/CSIRTKNF/CTI/tree/main/ai-offensive-panels) | ok | 7361 | +0 / −0 |
-| `auss-knf-ioc-blocklist` | [auss/knf-ioc-blocklist — knf-ai-panels](https://github.com/auss/knf-ioc-blocklist) | ok | 20821 | +285 / −0 |
+| `csirt-knf-ai-offensive-panels` | [CSIRT KNF CTI — ai-offensive-panels](https://github.com/CSIRTKNF/CTI/tree/main/ai-offensive-panels) | ok | 7545 | +558 / −374 |
+| `auss-knf-ioc-blocklist` | [auss/knf-ioc-blocklist — knf-ai-panels](https://github.com/auss/knf-ioc-blocklist) | ok | 20821 | +0 / −0 |
 | `dominion2-reverse-engineering-iocs` | [dominion2/reverse-engineering-and-malware-analysis — iocs](https://github.com/dominion2/reverse-engineering-and-malware-analysis/tree/7f3a541b6f793ff7d9efaa7d21bc989eb59daf36/iocs) | ok | 1594 | +0 / −0 |
 
 Formats handled by the updater:
@@ -58,21 +58,21 @@ Upstream repositories retain their own licences and terms. This project only pro
 
 | File | Lines | Bytes | SHA-256 (prefix) |
 |---|---:|---:|---|
-| `data/malicious_ipv4.txt` | 23632 | 336,458 | `efe81578fc17d1d7…` |
-| `data/malicious_ipv4_cidr.txt` | 23632 | 407,354 | `e944b39f1934115a…` |
-| `data/malicious_ipv4.csv` | 23633 | 1,397,504 | `d8f01890c1ef8b76…` |
-| `data/new_ips.txt` | 0 | 0 | `e3b0c44298fc1c14…` |
-| `data/removed_ips.txt` | 0 | 0 | `e3b0c44298fc1c14…` |
-| `data/source_overlap.csv` | 5 | 317 | `0681cbc2f974aa4f…` |
+| `data/malicious_ipv4.txt` | 24006 | 341,846 | `c0637e0b6896b196…` |
+| `data/malicious_ipv4_cidr.txt` | 24006 | 413,864 | `06ffd481e1109168…` |
+| `data/malicious_ipv4.csv` | 24007 | 1,409,160 | `47c2415a76d4aa62…` |
+| `data/new_ips.txt` | 376 | 5,415 | `2a516211f4b5e299…` |
+| `data/removed_ips.txt` | 2 | 27 | `797dd1f333d36ff4…` |
+| `data/source_overlap.csv` | 5 | 317 | `5e51021637f6f316…` |
 
 ## Source overlap
 
 | source | `rasmuswiegman-public-lists` | `csirt-knf-ai-offensive-panels` | `auss-knf-ioc-blocklist` | `dominion2-reverse-engineering-iocs` |
 |---|---:|---:|---:|---:|
-| `rasmuswiegman-public-lists` | 9565 | 3134 | 7019 | 285 |
-| `csirt-knf-ai-offensive-panels` | 3134 | 7361 | 7337 | 464 |
-| `auss-knf-ioc-blocklist` | 7019 | 7337 | 20821 | 1286 |
-| `dominion2-reverse-engineering-iocs` | 285 | 464 | 1286 | 1594 |
+| `rasmuswiegman-public-lists` | 9565 | 3132 | 7019 | 285 |
+| `csirt-knf-ai-offensive-panels` | 3132 | 7545 | 7144 | 453 |
+| `auss-knf-ioc-blocklist` | 7019 | 7144 | 20821 | 1286 |
+| `dominion2-reverse-engineering-iocs` | 285 | 453 | 1286 | 1594 |
 
 ## How it works
 
