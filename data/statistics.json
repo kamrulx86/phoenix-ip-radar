@@ -1,10 +1,10 @@
 {
   "project": "Phoenix IP Radar",
   "repo": "https://github.com/kamrulx86/phoenix-ip-radar",
-  "generated_at_utc": "2027-01-01T15:42:10Z",
+  "generated_at_utc": "2027-01-02T03:28:26Z",
   "total_unique_ipv4": 24267,
-  "previous_total_unique_ipv4": 24006,
-  "added_count": 261,
+  "previous_total_unique_ipv4": 24267,
+  "added_count": 0,
   "removed_count": 0,
   "allowlist_entries": 14,
   "sources": [
@@ -60,9 +60,9 @@
         }
       ],
       "error": null,
-      "added": 336,
-      "removed": 426,
-      "previous_unique_ips": 7545
+      "added": 0,
+      "removed": 0,
+      "previous_unique_ips": 7455
     },
     {
       "id": "auss-knf-ioc-blocklist",
@@ -71,20 +71,20 @@
       "description": "Daily IPv4 blocklist built by auss from the CSIRT KNF ai-offensive-panels feed (ports removed, public resolvers/Cloudflare/GitHub excluded upstream).",
       "status": "ok",
       "fallback_used": false,
-      "unique_ips": 21201,
-      "raw_items": 21202,
+      "unique_ips": 21460,
+      "raw_items": 21461,
       "files": [
         {
           "url": "https://raw.githubusercontent.com/auss/knf-ioc-blocklist/main/knf-ai-panels.txt",
           "format": "plain_ip_lines",
-          "bytes": 301426,
-          "sha256": "3f5a811dea973d8102f56a40c93c04eced06f92a59956722c145505bae2a598c",
-          "extracted_urls": 21201,
+          "bytes": 305136,
+          "sha256": "d4cf120c47d7788c05fe02241105c15404992e045231a56f374d2a06bf5f83d9",
+          "extracted_urls": 21460,
           "status": "ok"
         }
       ],
       "error": null,
-      "added": 0,
+      "added": 259,
       "removed": 0,
       "previous_unique_ips": 21201
     },
@@ -125,19 +125,19 @@
     "rasmuswiegman-public-lists": {
       "rasmuswiegman-public-lists": 9565,
       "csirt-knf-ai-offensive-panels": 3087,
-      "auss-knf-ioc-blocklist": 7022,
+      "auss-knf-ioc-blocklist": 7024,
       "dominion2-reverse-engineering-iocs": 285
     },
     "csirt-knf-ai-offensive-panels": {
       "rasmuswiegman-public-lists": 3087,
       "csirt-knf-ai-offensive-panels": 7455,
-      "auss-knf-ioc-blocklist": 7170,
+      "auss-knf-ioc-blocklist": 7429,
       "dominion2-reverse-engineering-iocs": 436
     },
     "auss-knf-ioc-blocklist": {
-      "rasmuswiegman-public-lists": 7022,
-      "csirt-knf-ai-offensive-panels": 7170,
-      "auss-knf-ioc-blocklist": 21201,
+      "rasmuswiegman-public-lists": 7024,
+      "csirt-knf-ai-offensive-panels": 7429,
+      "auss-knf-ioc-blocklist": 21460,
       "dominion2-reverse-engineering-iocs": 1287
     },
     "dominion2-reverse-engineering-iocs": {
@@ -160,13 +160,13 @@
     },
     "data/malicious_ipv4.csv": {
       "lines": 24268,
-      "bytes": 1419455,
-      "sha256": "639db7cc711dae77da800f8c91cf3a50782fd642e0ddfe1b558f6658ed474c4d"
+      "bytes": 1425412,
+      "sha256": "0fc8d30bbad9cbc2f2bc3b738fc66b646b42059ab32380604aabeca23e0b687c"
     },
     "data/new_ips.txt": {
-      "lines": 261,
-      "bytes": 3733,
-      "sha256": "2c84cf79a38ec9560225705db5ce9f2f4c405afe31e0ab32374351710110d952"
+      "lines": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "data/removed_ips.txt": {
       "lines": 0,
@@ -176,7 +176,7 @@
     "data/source_overlap.csv": {
       "lines": 5,
       "bytes": 317,
-      "sha256": "e7671be57cacb7cc99c440724d0d610c239cf6c488205b6c9c29a5e46eba353e"
+      "sha256": "539b704639ac5f6b60169c5de0a07a395a5bdd3bf915d8bbf2d252e98ed3bcda"
     }
   },
   "files_list": [

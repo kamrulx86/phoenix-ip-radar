@@ -1,7 +1,7 @@
 ip,source_count,sources
 1.12.53.22,1,rasmuswiegman-public-lists
 1.12.74.49,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-1.12.80.218,1,csirt-knf-ai-offensive-panels
+1.12.80.218,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 1.12.231.91,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 1.12.246.168,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 1.12.251.7,1,auss-knf-ioc-blocklist
@@ -49,7 +49,7 @@ ip,source_count,sources
 1.94.31.224,1,rasmuswiegman-public-lists
 1.94.128.210,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 1.94.145.106,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-1.94.176.168,1,csirt-knf-ai-offensive-panels
+1.94.176.168,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 1.94.194.127,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 1.94.219.34,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 1.94.237.33,1,auss-knf-ioc-blocklist
@@ -78,7 +78,7 @@ ip,source_count,sources
 2.25.92.89,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 2.25.93.150,1,rasmuswiegman-public-lists
 2.25.127.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-2.25.215.164,1,csirt-knf-ai-offensive-panels
+2.25.215.164,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 2.26.7.122,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 2.26.49.101,1,auss-knf-ioc-blocklist
 2.26.86.253,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -96,7 +96,7 @@ ip,source_count,sources
 2.26.225.79,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 2.26.227.84,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 2.26.227.86,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-2.26.227.220,1,csirt-knf-ai-offensive-panels
+2.26.227.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 2.26.227.221,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 2.26.252.48,1,dominion2-reverse-engineering-iocs
 2.27.5.36,1,auss-knf-ioc-blocklist
@@ -302,7 +302,7 @@ ip,source_count,sources
 5.178.101.130,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 5.180.33.135,1,rasmuswiegman-public-lists
 5.180.98.79,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-5.181.0.21,1,csirt-knf-ai-offensive-panels
+5.181.0.21,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.181.49.226,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 5.181.51.20,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 5.181.158.8,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -334,7 +334,7 @@ ip,source_count,sources
 5.222.118.112,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.222.130.38,1,auss-knf-ioc-blocklist
 5.222.137.82,1,auss-knf-ioc-blocklist
-5.222.217.17,1,csirt-knf-ai-offensive-panels
+5.222.217.17,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.223.55.201,1,auss-knf-ioc-blocklist
 5.223.58.51,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 5.223.87.191,1,auss-knf-ioc-blocklist
@@ -362,7 +362,7 @@ ip,source_count,sources
 5.231.240.5,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.231.248.13,1,dominion2-reverse-engineering-iocs
 5.252.102.9,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-5.252.102.206,1,csirt-knf-ai-offensive-panels
+5.252.102.206,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.253.17.250,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 5.253.86.27,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 5.253.232.95,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1068,7 +1068,7 @@ ip,source_count,sources
 8.216.97.8,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.216.100.107,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 8.217.10.173,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-8.217.46.157,1,csirt-knf-ai-offensive-panels
+8.217.46.157,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.217.56.239,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 8.217.58.125,1,auss-knf-ioc-blocklist
 8.217.76.52,1,dominion2-reverse-engineering-iocs
@@ -1082,7 +1082,7 @@ ip,source_count,sources
 8.217.226.218,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.217.238.191,1,rasmuswiegman-public-lists
 8.218.1.115,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-8.218.14.207,1,csirt-knf-ai-offensive-panels
+8.218.14.207,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.218.53.60,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.218.62.35,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 8.218.73.74,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1099,7 +1099,7 @@ ip,source_count,sources
 8.219.0.110,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.219.0.201,1,auss-knf-ioc-blocklist
 8.219.8.107,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-8.219.11.235,1,csirt-knf-ai-offensive-panels
+8.219.11.235,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.219.12.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.219.15.247,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 8.219.54.68,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1323,10 +1323,10 @@ ip,source_count,sources
 13.63.139.213,1,rasmuswiegman-public-lists
 13.70.6.65,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 13.70.28.43,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-13.114.113.97,1,csirt-knf-ai-offensive-panels
+13.114.113.97,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 13.115.33.112,1,rasmuswiegman-public-lists
 13.115.67.238,1,rasmuswiegman-public-lists
-13.121.87.151,1,csirt-knf-ai-offensive-panels
+13.121.87.151,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 13.124.73.53,1,rasmuswiegman-public-lists
 13.125.20.122,1,rasmuswiegman-public-lists
 13.125.38.129,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1571,7 +1571,7 @@ ip,source_count,sources
 23.26.125.116,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 23.26.204.107,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 23.26.237.186,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-23.26.237.194,1,csirt-knf-ai-offensive-panels
+23.26.237.194,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 23.26.251.92,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 23.26.251.206,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 23.27.0.181,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1588,7 +1588,7 @@ ip,source_count,sources
 23.27.99.126,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 23.27.113.46,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 23.27.113.110,1,auss-knf-ioc-blocklist
-23.27.139.36,1,csirt-knf-ai-offensive-panels
+23.27.139.36,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 23.27.163.169,1,auss-knf-ioc-blocklist
 23.27.169.44,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 23.27.177.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -1675,7 +1675,7 @@ ip,source_count,sources
 23.136.172.163,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 23.136.188.233,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 23.137.105.206,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-23.137.248.225,1,csirt-knf-ai-offensive-panels
+23.137.248.225,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 23.137.251.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 23.137.251.89,1,rasmuswiegman-public-lists
 23.137.251.119,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
@@ -1914,7 +1914,7 @@ ip,source_count,sources
 27.124.34.49,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 27.124.34.60,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 27.124.34.64,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
-27.124.37.67,1,csirt-knf-ai-offensive-panels
+27.124.37.67,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 27.124.40.65,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 27.124.40.69,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 27.124.40.72,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -1923,9 +1923,9 @@ ip,source_count,sources
 27.124.40.135,4,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 27.124.41.53,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 27.124.42.168,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-27.124.45.147,1,csirt-knf-ai-offensive-panels
+27.124.45.147,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 27.124.45.149,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-27.124.45.151,1,csirt-knf-ai-offensive-panels
+27.124.45.151,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 27.124.45.155,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 27.124.45.166,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 27.124.45.169,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -1976,7 +1976,7 @@ ip,source_count,sources
 31.56.209.175,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 31.56.227.198,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 31.57.24.204,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-31.57.26.4,1,csirt-knf-ai-offensive-panels
+31.57.26.4,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 31.57.26.245,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 31.57.46.132,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 31.57.51.146,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -2002,7 +2002,7 @@ ip,source_count,sources
 31.58.210.252,1,auss-knf-ioc-blocklist
 31.58.210.253,1,auss-knf-ioc-blocklist
 31.58.210.254,1,auss-knf-ioc-blocklist
-31.58.216.152,1,csirt-knf-ai-offensive-panels
+31.58.216.152,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 31.58.216.211,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 31.58.216.229,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 31.59.119.143,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -2099,7 +2099,7 @@ ip,source_count,sources
 34.46.161.167,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 34.47.181.122,1,rasmuswiegman-public-lists
 34.50.101.117,1,auss-knf-ioc-blocklist
-34.51.58.233,1,csirt-knf-ai-offensive-panels
+34.51.58.233,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 34.57.189.60,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 34.58.128.252,1,auss-knf-ioc-blocklist
 34.60.46.237,1,rasmuswiegman-public-lists
@@ -2111,7 +2111,7 @@ ip,source_count,sources
 34.66.190.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 34.66.232.211,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 34.67.4.255,1,auss-knf-ioc-blocklist
-34.70.164.51,1,csirt-knf-ai-offensive-panels
+34.70.164.51,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 34.71.58.49,1,auss-knf-ioc-blocklist
 34.73.85.34,1,rasmuswiegman-public-lists
 34.80.125.233,1,auss-knf-ioc-blocklist
@@ -2208,7 +2208,7 @@ ip,source_count,sources
 35.220.201.149,1,auss-knf-ioc-blocklist
 35.220.204.57,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 35.221.147.129,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-35.224.37.198,1,csirt-knf-ai-offensive-panels
+35.224.37.198,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 35.225.84.229,1,rasmuswiegman-public-lists
 35.225.200.112,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 35.226.69.177,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -2224,7 +2224,7 @@ ip,source_count,sources
 36.35.153.3,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 36.67.186.89,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 36.95.133.42,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-36.95.205.37,1,csirt-knf-ai-offensive-panels
+36.95.205.37,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 36.99.161.186,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 36.133.89.149,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 36.133.125.132,1,rasmuswiegman-public-lists
@@ -3058,7 +3058,7 @@ ip,source_count,sources
 38.22.89.159,1,auss-knf-ioc-blocklist
 38.22.89.165,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 38.22.90.175,1,auss-knf-ioc-blocklist
-38.22.90.247,1,csirt-knf-ai-offensive-panels
+38.22.90.247,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.22.91.171,1,rasmuswiegman-public-lists
 38.22.93.72,1,rasmuswiegman-public-lists
 38.22.95.171,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -3367,7 +3367,7 @@ ip,source_count,sources
 38.60.227.65,1,auss-knf-ioc-blocklist
 38.60.227.229,1,auss-knf-ioc-blocklist
 38.60.230.194,1,auss-knf-ioc-blocklist
-38.60.233.117,1,csirt-knf-ai-offensive-panels
+38.60.233.117,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.60.241.152,1,rasmuswiegman-public-lists
 38.60.243.21,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.60.249.188,1,auss-knf-ioc-blocklist
@@ -3431,7 +3431,7 @@ ip,source_count,sources
 38.76.196.61,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.76.196.75,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.76.196.102,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-38.76.196.159,1,csirt-knf-ai-offensive-panels
+38.76.196.159,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.76.196.184,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.76.197.76,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.76.197.202,1,rasmuswiegman-public-lists
@@ -3504,7 +3504,7 @@ ip,source_count,sources
 38.97.254.173,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 38.97.254.193,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.101.58.213,1,auss-knf-ioc-blocklist
-38.101.58.214,1,csirt-knf-ai-offensive-panels
+38.101.58.214,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.102.8.157,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 38.102.127.4,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 38.110.228.10,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -3535,7 +3535,7 @@ ip,source_count,sources
 38.147.172.79,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.147.172.184,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 38.147.173.172,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-38.147.173.241,1,csirt-knf-ai-offensive-panels
+38.147.173.241,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.175.198.66,1,rasmuswiegman-public-lists
 38.175.198.101,1,rasmuswiegman-public-lists
 38.175.198.150,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -3544,7 +3544,7 @@ ip,source_count,sources
 38.180.106.216,1,auss-knf-ioc-blocklist
 38.180.150.100,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 38.186.163.12,1,rasmuswiegman-public-lists
-38.189.48.52,1,csirt-knf-ai-offensive-panels
+38.189.48.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.189.48.60,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 38.189.48.193,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 38.189.51.167,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -3666,7 +3666,7 @@ ip,source_count,sources
 39.104.204.165,1,rasmuswiegman-public-lists
 39.105.24.153,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 39.105.50.95,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-39.105.70.57,1,csirt-knf-ai-offensive-panels
+39.105.70.57,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.105.74.255,1,auss-knf-ioc-blocklist
 39.105.115.117,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 39.105.125.235,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -3675,7 +3675,7 @@ ip,source_count,sources
 39.106.20.86,1,rasmuswiegman-public-lists
 39.106.146.218,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.106.174.108,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-39.106.184.53,1,csirt-knf-ai-offensive-panels
+39.106.184.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.106.248.156,1,auss-knf-ioc-blocklist
 39.107.30.89,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.107.45.43,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -3698,7 +3698,7 @@ ip,source_count,sources
 39.109.60.157,1,auss-knf-ioc-blocklist
 39.109.60.240,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.109.61.141,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-39.109.62.207,1,csirt-knf-ai-offensive-panels
+39.109.62.207,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 39.109.63.48,1,auss-knf-ioc-blocklist
 39.109.63.130,1,auss-knf-ioc-blocklist
 39.109.63.233,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -3841,7 +3841,7 @@ ip,source_count,sources
 43.98.163.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.98.163.80,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.103.2.249,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-43.103.36.111,1,csirt-knf-ai-offensive-panels
+43.103.36.111,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.103.52.10,1,auss-knf-ioc-blocklist
 43.106.20.37,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.106.49.3,1,auss-knf-ioc-blocklist
@@ -3885,7 +3885,7 @@ ip,source_count,sources
 43.106.92.159,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.106.93.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.106.94.7,1,auss-knf-ioc-blocklist
-43.106.96.54,1,csirt-knf-ai-offensive-panels
+43.106.96.54,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.106.96.115,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.106.96.177,1,auss-knf-ioc-blocklist
 43.106.96.234,1,auss-knf-ioc-blocklist
@@ -4086,7 +4086,7 @@ ip,source_count,sources
 43.110.75.15,1,auss-knf-ioc-blocklist
 43.110.75.133,1,auss-knf-ioc-blocklist
 43.110.75.134,1,auss-knf-ioc-blocklist
-43.110.76.192,1,csirt-knf-ai-offensive-panels
+43.110.76.192,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.110.143.222,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.110.144.59,1,auss-knf-ioc-blocklist
 43.110.144.212,1,auss-knf-ioc-blocklist
@@ -4667,7 +4667,7 @@ ip,source_count,sources
 43.134.66.218,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.134.68.153,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.134.71.152,1,auss-knf-ioc-blocklist
-43.134.76.227,1,csirt-knf-ai-offensive-panels
+43.134.76.227,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.134.81.183,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.134.85.213,1,rasmuswiegman-public-lists
 43.134.90.210,1,rasmuswiegman-public-lists
@@ -4748,7 +4748,7 @@ ip,source_count,sources
 43.138.182.104,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.138.196.198,1,rasmuswiegman-public-lists
 43.138.216.83,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-43.138.235.68,1,csirt-knf-ai-offensive-panels
+43.138.235.68,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.138.237.188,1,auss-knf-ioc-blocklist
 43.139.11.29,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.139.29.63,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -4778,7 +4778,7 @@ ip,source_count,sources
 43.142.40.157,1,rasmuswiegman-public-lists
 43.142.42.83,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.142.58.206,1,auss-knf-ioc-blocklist
-43.142.60.198,1,csirt-knf-ai-offensive-panels
+43.142.60.198,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.142.64.3,1,dominion2-reverse-engineering-iocs
 43.142.84.84,1,rasmuswiegman-public-lists
 43.142.93.201,1,rasmuswiegman-public-lists
@@ -4891,7 +4891,7 @@ ip,source_count,sources
 43.153.34.171,1,auss-knf-ioc-blocklist
 43.153.36.213,1,auss-knf-ioc-blocklist
 43.153.47.14,1,auss-knf-ioc-blocklist
-43.153.48.191,1,csirt-knf-ai-offensive-panels
+43.153.48.191,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.153.53.43,1,auss-knf-ioc-blocklist
 43.153.53.215,1,auss-knf-ioc-blocklist
 43.153.56.7,1,auss-knf-ioc-blocklist
@@ -4965,7 +4965,7 @@ ip,source_count,sources
 43.154.88.118,1,auss-knf-ioc-blocklist
 43.154.93.8,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.154.94.182,1,auss-knf-ioc-blocklist
-43.154.98.93,1,csirt-knf-ai-offensive-panels
+43.154.98.93,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.154.104.153,1,auss-knf-ioc-blocklist
 43.154.112.236,1,auss-knf-ioc-blocklist
 43.154.113.123,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -5279,7 +5279,7 @@ ip,source_count,sources
 43.157.208.79,1,auss-knf-ioc-blocklist
 43.157.208.159,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.157.208.200,1,auss-knf-ioc-blocklist
-43.157.208.241,1,csirt-knf-ai-offensive-panels
+43.157.208.241,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.157.209.170,1,auss-knf-ioc-blocklist
 43.157.209.180,1,auss-knf-ioc-blocklist
 43.157.209.186,1,auss-knf-ioc-blocklist
@@ -5319,10 +5319,10 @@ ip,source_count,sources
 43.159.59.133,1,rasmuswiegman-public-lists
 43.159.135.148,1,auss-knf-ioc-blocklist
 43.159.140.50,1,auss-knf-ioc-blocklist
-43.159.144.26,1,csirt-knf-ai-offensive-panels
+43.159.144.26,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.159.148.63,1,auss-knf-ioc-blocklist
 43.159.152.210,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-43.159.170.56,1,csirt-knf-ai-offensive-panels
+43.159.170.56,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.159.227.131,1,auss-knf-ioc-blocklist
 43.160.204.141,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.160.208.209,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -5333,8 +5333,8 @@ ip,source_count,sources
 43.160.214.37,1,auss-knf-ioc-blocklist
 43.160.216.95,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.160.221.208,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-43.160.222.52,1,csirt-knf-ai-offensive-panels
-43.160.223.90,1,csirt-knf-ai-offensive-panels
+43.160.222.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+43.160.223.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.160.223.200,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.160.223.250,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.160.225.65,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -6209,12 +6209,12 @@ ip,source_count,sources
 43.251.116.186,1,auss-knf-ioc-blocklist
 43.251.117.44,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.251.224.34,1,rasmuswiegman-public-lists
-43.251.224.65,1,csirt-knf-ai-offensive-panels
+43.251.224.65,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.251.224.117,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 43.251.224.148,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-43.251.224.156,1,csirt-knf-ai-offensive-panels
-43.251.224.157,1,csirt-knf-ai-offensive-panels
-43.251.224.166,1,csirt-knf-ai-offensive-panels
+43.251.224.156,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+43.251.224.157,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+43.251.224.166,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.251.224.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 43.251.224.234,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 43.251.225.152,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -6333,7 +6333,7 @@ ip,source_count,sources
 45.61.183.245,1,rasmuswiegman-public-lists
 45.62.116.235,1,auss-knf-ioc-blocklist
 45.63.22.216,1,auss-knf-ioc-blocklist
-45.63.25.253,1,csirt-knf-ai-offensive-panels
+45.63.25.253,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.63.34.140,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 45.63.64.160,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 45.63.65.117,1,auss-knf-ioc-blocklist
@@ -6423,7 +6423,7 @@ ip,source_count,sources
 45.85.76.46,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.85.76.88,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 45.85.76.209,1,rasmuswiegman-public-lists
-45.86.63.52,1,csirt-knf-ai-offensive-panels
+45.86.63.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.86.64.22,1,auss-knf-ioc-blocklist
 45.86.67.125,1,auss-knf-ioc-blocklist
 45.86.69.222,1,auss-knf-ioc-blocklist
@@ -6501,9 +6501,9 @@ ip,source_count,sources
 45.128.12.175,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 45.128.118.65,1,auss-knf-ioc-blocklist
 45.128.119.152,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-45.128.147.112,1,csirt-knf-ai-offensive-panels
+45.128.147.112,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.128.220.137,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-45.128.235.28,1,csirt-knf-ai-offensive-panels
+45.128.235.28,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.129.8.95,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 45.129.8.222,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 45.132.74.165,1,auss-knf-ioc-blocklist
@@ -6708,7 +6708,7 @@ ip,source_count,sources
 45.195.8.100,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.195.8.149,1,auss-knf-ioc-blocklist
 45.195.8.194,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-45.195.9.128,1,csirt-knf-ai-offensive-panels
+45.195.9.128,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.195.56.181,1,auss-knf-ioc-blocklist
 45.195.60.243,1,auss-knf-ioc-blocklist
 45.195.69.140,1,auss-knf-ioc-blocklist
@@ -6876,7 +6876,7 @@ ip,source_count,sources
 45.200.51.244,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 45.201.216.16,1,dominion2-reverse-engineering-iocs
 45.201.216.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-45.201.216.136,1,csirt-knf-ai-offensive-panels
+45.201.216.136,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.202.0.16,1,auss-knf-ioc-blocklist
 45.202.0.23,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 45.202.1.16,1,rasmuswiegman-public-lists
@@ -7025,7 +7025,7 @@ ip,source_count,sources
 45.205.19.195,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 45.205.20.155,1,auss-knf-ioc-blocklist
 45.205.21.233,1,rasmuswiegman-public-lists
-45.205.23.155,1,csirt-knf-ai-offensive-panels
+45.205.23.155,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.205.26.239,1,rasmuswiegman-public-lists
 45.205.30.11,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 45.205.30.94,1,rasmuswiegman-public-lists
@@ -7109,8 +7109,8 @@ ip,source_count,sources
 45.207.242.91,1,auss-knf-ioc-blocklist
 45.207.243.24,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.221.97.80,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-45.221.97.233,1,csirt-knf-ai-offensive-panels
-45.221.99.178,1,csirt-knf-ai-offensive-panels
+45.221.97.233,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+45.221.99.178,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 45.221.112.25,1,auss-knf-ioc-blocklist
 45.221.118.7,1,dominion2-reverse-engineering-iocs
 45.221.118.11,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -7187,13 +7187,13 @@ ip,source_count,sources
 47.74.58.228,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.76.61.10,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.76.71.183,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
-47.76.78.166,1,csirt-knf-ai-offensive-panels
+47.76.78.166,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.76.80.41,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.76.100.224,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.76.152.26,1,rasmuswiegman-public-lists
 47.76.161.167,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.76.163.166,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-47.76.190.192,1,csirt-knf-ai-offensive-panels
+47.76.190.192,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.76.191.104,1,rasmuswiegman-public-lists
 47.76.224.255,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.76.236.10,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -7877,7 +7877,7 @@ ip,source_count,sources
 47.105.38.34,1,auss-knf-ioc-blocklist
 47.105.68.176,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.106.86.190,1,rasmuswiegman-public-lists
-47.107.52.71,1,csirt-knf-ai-offensive-panels
+47.107.52.71,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.107.73.28,1,rasmuswiegman-public-lists
 47.107.129.205,1,rasmuswiegman-public-lists
 47.107.165.169,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
@@ -7886,7 +7886,7 @@ ip,source_count,sources
 47.108.129.185,1,auss-knf-ioc-blocklist
 47.108.136.171,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.108.140.10,1,rasmuswiegman-public-lists
-47.108.160.124,1,csirt-knf-ai-offensive-panels
+47.108.160.124,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.108.163.147,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.109.50.59,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.109.63.250,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -7926,7 +7926,7 @@ ip,source_count,sources
 47.116.209.81,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.117.15.45,1,rasmuswiegman-public-lists
 47.117.59.2,1,auss-knf-ioc-blocklist
-47.117.68.17,1,csirt-knf-ai-offensive-panels
+47.117.68.17,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.117.82.162,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.117.89.31,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.117.123.223,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -7953,7 +7953,7 @@ ip,source_count,sources
 47.122.107.249,1,rasmuswiegman-public-lists
 47.122.112.195,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.122.114.156,1,rasmuswiegman-public-lists
-47.122.119.64,1,csirt-knf-ai-offensive-panels
+47.122.119.64,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.122.120.188,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.122.127.87,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.128.240.23,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -8029,11 +8029,11 @@ ip,source_count,sources
 47.236.174.214,1,auss-knf-ioc-blocklist
 47.236.176.95,1,auss-knf-ioc-blocklist
 47.236.176.165,1,auss-knf-ioc-blocklist
-47.236.176.213,1,csirt-knf-ai-offensive-panels
+47.236.176.213,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.236.177.124,1,auss-knf-ioc-blocklist
 47.236.181.48,1,auss-knf-ioc-blocklist
 47.236.182.235,1,auss-knf-ioc-blocklist
-47.236.186.31,1,csirt-knf-ai-offensive-panels
+47.236.186.31,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.236.194.149,1,auss-knf-ioc-blocklist
 47.236.202.18,1,auss-knf-ioc-blocklist
 47.236.203.150,1,auss-knf-ioc-blocklist
@@ -8119,7 +8119,7 @@ ip,source_count,sources
 47.238.178.240,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.238.186.158,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.238.201.145,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-47.238.202.151,1,csirt-knf-ai-offensive-panels
+47.238.202.151,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.238.211.78,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.238.215.100,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.239.21.145,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -8153,11 +8153,11 @@ ip,source_count,sources
 47.242.147.189,1,rasmuswiegman-public-lists
 47.242.168.158,1,auss-knf-ioc-blocklist
 47.242.200.7,1,auss-knf-ioc-blocklist
-47.242.201.8,1,csirt-knf-ai-offensive-panels
+47.242.201.8,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.242.203.233,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.242.212.167,1,auss-knf-ioc-blocklist
 47.242.214.159,1,rasmuswiegman-public-lists
-47.242.216.99,1,csirt-knf-ai-offensive-panels
+47.242.216.99,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.242.225.118,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.242.241.46,1,auss-knf-ioc-blocklist
 47.243.19.175,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -8179,7 +8179,7 @@ ip,source_count,sources
 47.243.111.85,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 47.243.170.27,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 47.243.199.99,1,auss-knf-ioc-blocklist
-47.243.207.84,1,csirt-knf-ai-offensive-panels
+47.243.207.84,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.243.221.250,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 47.243.242.104,1,auss-knf-ioc-blocklist
 47.245.26.13,1,auss-knf-ioc-blocklist
@@ -8721,7 +8721,7 @@ ip,source_count,sources
 51.15.26.143,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 51.15.111.242,1,rasmuswiegman-public-lists
 51.21.169.175,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-51.21.170.137,1,csirt-knf-ai-offensive-panels
+51.21.170.137,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 51.21.222.41,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 51.38.49.39,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 51.38.223.57,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -8880,7 +8880,7 @@ ip,source_count,sources
 52.128.246.154,1,auss-knf-ioc-blocklist
 52.128.246.182,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 52.128.246.194,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-52.128.248.90,1,csirt-knf-ai-offensive-panels
+52.128.248.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 52.128.248.226,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 52.147.5.25,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 52.172.140.192,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -8965,7 +8965,7 @@ ip,source_count,sources
 59.110.27.234,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 59.110.36.4,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 59.110.53.241,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-59.110.105.81,1,csirt-knf-ai-offensive-panels
+59.110.105.81,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 59.110.112.123,1,auss-knf-ioc-blocklist
 59.110.115.237,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 59.110.170.234,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -9449,7 +9449,7 @@ ip,source_count,sources
 64.90.3.3,1,auss-knf-ioc-blocklist
 64.90.3.246,1,auss-knf-ioc-blocklist
 64.90.4.83,1,dominion2-reverse-engineering-iocs
-64.90.6.177,1,csirt-knf-ai-offensive-panels
+64.90.6.177,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.90.7.21,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 64.90.7.99,1,auss-knf-ioc-blocklist
 64.90.7.230,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
@@ -9524,7 +9524,7 @@ ip,source_count,sources
 64.176.236.75,1,auss-knf-ioc-blocklist
 64.177.11.155,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.177.12.92,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
-64.177.41.8,1,csirt-knf-ai-offensive-panels
+64.177.41.8,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.177.43.12,1,auss-knf-ioc-blocklist
 64.177.46.17,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 64.177.48.162,1,auss-knf-ioc-blocklist
@@ -9533,7 +9533,7 @@ ip,source_count,sources
 64.177.54.100,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.177.59.1,1,auss-knf-ioc-blocklist
 64.177.59.135,1,auss-knf-ioc-blocklist
-64.177.62.33,1,csirt-knf-ai-offensive-panels
+64.177.62.33,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.177.62.153,1,auss-knf-ioc-blocklist
 64.177.62.178,1,auss-knf-ioc-blocklist
 64.177.117.143,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -9543,7 +9543,7 @@ ip,source_count,sources
 64.177.227.31,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.177.228.214,1,auss-knf-ioc-blocklist
 64.177.229.17,1,auss-knf-ioc-blocklist
-64.177.231.232,1,csirt-knf-ai-offensive-panels
+64.177.231.232,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 64.178.99.129,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 64.178.101.94,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 64.181.210.32,1,rasmuswiegman-public-lists
@@ -9614,7 +9614,7 @@ ip,source_count,sources
 66.42.41.176,1,rasmuswiegman-public-lists
 66.42.45.31,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 66.42.48.44,1,auss-knf-ioc-blocklist
-66.42.49.143,1,csirt-knf-ai-offensive-panels
+66.42.49.143,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 66.42.53.228,1,auss-knf-ioc-blocklist
 66.42.80.2,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 66.42.81.86,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -9644,7 +9644,7 @@ ip,source_count,sources
 66.154.113.23,1,rasmuswiegman-public-lists
 66.154.117.178,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 66.154.119.224,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-66.154.125.30,1,csirt-knf-ai-offensive-panels
+66.154.125.30,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 66.163.117.223,1,auss-knf-ioc-blocklist
 66.179.30.63,1,auss-knf-ioc-blocklist
 66.179.30.72,1,auss-knf-ioc-blocklist
@@ -9761,7 +9761,7 @@ ip,source_count,sources
 69.6.226.223,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.8.132.217,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 69.8.133.45,1,auss-knf-ioc-blocklist
-69.8.133.204,1,csirt-knf-ai-offensive-panels
+69.8.133.204,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.8.139.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.12.78.58,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 69.12.91.69,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -9796,12 +9796,12 @@ ip,source_count,sources
 69.80.225.98,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 69.80.225.103,1,rasmuswiegman-public-lists
 69.80.225.156,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-69.80.225.193,1,csirt-knf-ai-offensive-panels
+69.80.225.193,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.80.225.253,1,auss-knf-ioc-blocklist
 69.164.202.225,1,rasmuswiegman-public-lists
 69.165.65.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.165.65.164,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-69.165.65.224,1,csirt-knf-ai-offensive-panels
+69.165.65.224,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.165.66.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 69.165.66.229,4,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 69.165.67.203,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -9855,7 +9855,7 @@ ip,source_count,sources
 72.19.3.189,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.51.56.15,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.51.57.81,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-72.51.59.13,1,csirt-knf-ai-offensive-panels
+72.51.59.13,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.51.59.188,1,auss-knf-ioc-blocklist
 72.56.16.82,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 72.56.16.240,1,auss-knf-ioc-blocklist
@@ -9871,7 +9871,7 @@ ip,source_count,sources
 72.61.113.232,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.61.145.7,1,rasmuswiegman-public-lists
 72.61.229.149,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-72.61.242.66,1,csirt-knf-ai-offensive-panels
+72.61.242.66,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.62.95.26,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 72.62.97.216,1,dominion2-reverse-engineering-iocs
 72.62.122.29,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -10069,12 +10069,12 @@ ip,source_count,sources
 79.182.32.245,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 79.183.55.18,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 79.183.57.22,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-79.183.57.78,1,csirt-knf-ai-offensive-panels
+79.183.57.78,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 79.183.108.55,1,auss-knf-ioc-blocklist
 79.183.108.57,1,auss-knf-ioc-blocklist
 79.183.108.64,1,auss-knf-ioc-blocklist
 79.183.108.110,1,auss-knf-ioc-blocklist
-79.183.108.137,1,csirt-knf-ai-offensive-panels
+79.183.108.137,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 79.188.132.177,1,auss-knf-ioc-blocklist
 80.47.3.14,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 80.47.3.184,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -10451,7 +10451,7 @@ ip,source_count,sources
 82.158.201.251,1,auss-knf-ioc-blocklist
 82.158.201.252,1,auss-knf-ioc-blocklist
 82.158.201.253,1,auss-knf-ioc-blocklist
-82.158.202.109,1,csirt-knf-ai-offensive-panels
+82.158.202.109,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 82.158.202.127,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 82.158.203.139,1,auss-knf-ioc-blocklist
 82.158.203.155,1,auss-knf-ioc-blocklist
@@ -10875,7 +10875,7 @@ ip,source_count,sources
 84.32.220.87,1,auss-knf-ioc-blocklist
 84.32.220.119,1,auss-knf-ioc-blocklist
 84.32.220.147,1,auss-knf-ioc-blocklist
-84.46.240.156,2,csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
+84.46.240.156,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 84.46.245.145,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 84.46.253.133,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 84.54.2.63,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -11003,7 +11003,7 @@ ip,source_count,sources
 85.190.110.39,1,auss-knf-ioc-blocklist
 85.190.110.73,1,auss-knf-ioc-blocklist
 85.190.113.247,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-85.192.24.88,1,csirt-knf-ai-offensive-panels
+85.192.24.88,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 85.192.26.123,1,rasmuswiegman-public-lists
 85.192.28.68,1,auss-knf-ioc-blocklist
 85.193.68.157,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11019,7 +11019,7 @@ ip,source_count,sources
 85.208.213.30,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 85.208.213.47,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 85.208.213.152,1,auss-knf-ioc-blocklist
-85.208.213.221,1,csirt-knf-ai-offensive-panels
+85.208.213.221,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 85.208.213.244,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 85.208.213.248,1,auss-knf-ioc-blocklist
 85.209.150.111,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11042,7 +11042,7 @@ ip,source_count,sources
 86.109.75.168,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 87.58.197.34,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 87.58.197.43,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-87.58.197.48,1,csirt-knf-ai-offensive-panels
+87.58.197.48,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 87.58.197.236,1,auss-knf-ioc-blocklist
 87.76.198.15,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 87.76.198.16,1,rasmuswiegman-public-lists
@@ -11058,7 +11058,7 @@ ip,source_count,sources
 87.83.207.241,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 87.83.207.242,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 87.86.87.2,1,rasmuswiegman-public-lists
-87.99.137.248,1,csirt-knf-ai-offensive-panels
+87.99.137.248,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 87.99.140.242,1,auss-knf-ioc-blocklist
 87.101.133.53,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 87.120.93.197,1,auss-knf-ioc-blocklist
@@ -11071,7 +11071,7 @@ ip,source_count,sources
 87.199.201.66,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 87.199.207.140,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 87.228.40.232,1,dominion2-reverse-engineering-iocs
-87.229.6.213,1,csirt-knf-ai-offensive-panels
+87.229.6.213,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 88.80.17.220,1,auss-knf-ioc-blocklist
 88.99.100.225,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 88.99.148.95,1,rasmuswiegman-public-lists
@@ -11140,7 +11140,7 @@ ip,source_count,sources
 89.124.67.39,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 89.124.67.99,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 89.124.71.144,1,rasmuswiegman-public-lists
-89.124.71.196,1,csirt-knf-ai-offensive-panels
+89.124.71.196,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 89.124.84.160,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 89.124.98.162,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 89.124.102.21,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11217,7 +11217,7 @@ ip,source_count,sources
 91.98.106.33,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 91.98.146.154,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 91.99.162.247,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-91.108.249.102,1,csirt-knf-ai-offensive-panels
+91.108.249.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 91.110.213.234,1,auss-knf-ioc-blocklist
 91.110.213.235,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 91.110.213.237,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
@@ -11495,7 +11495,7 @@ ip,source_count,sources
 93.123.109.247,1,rasmuswiegman-public-lists
 93.123.118.92,1,rasmuswiegman-public-lists
 93.127.133.44,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-93.127.139.26,1,csirt-knf-ai-offensive-panels
+93.127.139.26,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 93.127.139.101,1,auss-knf-ioc-blocklist
 93.127.141.163,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 93.127.160.246,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11530,7 +11530,7 @@ ip,source_count,sources
 93.152.223.155,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 93.152.224.109,1,auss-knf-ioc-blocklist
 93.152.224.129,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-93.152.224.237,1,csirt-knf-ai-offensive-panels
+93.152.224.237,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 93.157.196.214,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 93.177.76.134,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 93.177.76.159,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11547,7 +11547,7 @@ ip,source_count,sources
 94.23.35.36,1,rasmuswiegman-public-lists
 94.23.252.50,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.24.39.234,1,rasmuswiegman-public-lists
-94.26.0.5,1,csirt-knf-ai-offensive-panels
+94.26.0.5,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.26.0.233,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 94.26.3.65,2,dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 94.26.36.203,1,auss-knf-ioc-blocklist
@@ -11558,13 +11558,13 @@ ip,source_count,sources
 94.26.88.252,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 94.26.90.23,1,rasmuswiegman-public-lists
 94.26.90.72,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-94.26.106.29,1,csirt-knf-ai-offensive-panels
+94.26.106.29,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.26.106.150,1,rasmuswiegman-public-lists
 94.26.106.183,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 94.61.150.123,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.72.98.0,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.74.84.106,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-94.101.10.117,1,csirt-knf-ai-offensive-panels
+94.101.10.117,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.101.10.146,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.101.98.126,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.102.127.48,1,rasmuswiegman-public-lists
@@ -11618,7 +11618,7 @@ ip,source_count,sources
 94.237.62.97,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 94.237.78.177,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.237.79.166,1,auss-knf-ioc-blocklist
-94.249.143.35,1,csirt-knf-ai-offensive-panels
+94.249.143.35,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 94.249.169.35,1,auss-knf-ioc-blocklist
 94.249.172.27,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 94.249.178.235,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11726,7 +11726,7 @@ ip,source_count,sources
 96.62.74.15,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 96.62.74.16,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 96.62.77.77,1,auss-knf-ioc-blocklist
-96.62.218.77,1,csirt-knf-ai-offensive-panels
+96.62.218.77,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 96.62.218.179,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 96.62.218.186,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 96.62.224.85,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -11982,7 +11982,7 @@ ip,source_count,sources
 99.217.45.124,1,auss-knf-ioc-blocklist
 99.234.60.69,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 100.42.230.117,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-100.52.7.39,1,csirt-knf-ai-offensive-panels
+100.52.7.39,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 100.54.93.203,1,rasmuswiegman-public-lists
 100.55.111.118,1,rasmuswiegman-public-lists
 100.56.85.168,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -12017,7 +12017,7 @@ ip,source_count,sources
 101.32.191.130,1,auss-knf-ioc-blocklist
 101.32.206.32,1,auss-knf-ioc-blocklist
 101.32.210.59,1,auss-knf-ioc-blocklist
-101.32.218.114,1,csirt-knf-ai-offensive-panels
+101.32.218.114,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 101.32.220.174,1,auss-knf-ioc-blocklist
 101.32.223.85,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 101.32.244.212,1,rasmuswiegman-public-lists
@@ -12219,7 +12219,7 @@ ip,source_count,sources
 102.220.163.79,1,dominion2-reverse-engineering-iocs
 102.220.163.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 102.220.163.121,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-102.220.163.230,1,csirt-knf-ai-offensive-panels
+102.220.163.230,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.1.224.18,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 103.1.224.50,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.1.224.74,1,auss-knf-ioc-blocklist
@@ -12274,7 +12274,7 @@ ip,source_count,sources
 103.39.16.60,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.39.16.61,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.39.16.62,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-103.39.77.221,1,csirt-knf-ai-offensive-panels
+103.39.77.221,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.39.78.32,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.39.78.39,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.39.78.51,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -12362,11 +12362,11 @@ ip,source_count,sources
 103.60.223.61,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.62.52.229,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.184.45,1,auss-knf-ioc-blocklist
-103.67.252.3,1,csirt-knf-ai-offensive-panels
+103.67.252.3,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.252.17,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.252.27,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.252.42,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-103.67.252.47,1,csirt-knf-ai-offensive-panels
+103.67.252.47,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.252.57,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.67.252.74,1,auss-knf-ioc-blocklist
 103.67.252.81,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -12421,14 +12421,14 @@ ip,source_count,sources
 103.82.192.72,1,rasmuswiegman-public-lists
 103.83.86.254,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.83.87.191,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-103.84.91.93,1,csirt-knf-ai-offensive-panels
+103.84.91.93,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.84.155.153,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.84.155.217,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.85.20.214,1,auss-knf-ioc-blocklist
 103.85.224.113,1,rasmuswiegman-public-lists
 103.85.226.187,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.85.227.151,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-103.85.227.220,1,csirt-knf-ai-offensive-panels
+103.85.227.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.86.44.141,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.86.44.175,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.86.44.178,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -12455,7 +12455,7 @@ ip,source_count,sources
 103.101.178.206,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.106.190.216,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.106.191.5,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-103.106.191.31,1,csirt-knf-ai-offensive-panels
+103.106.191.31,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.106.191.40,1,rasmuswiegman-public-lists
 103.106.191.47,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.106.191.49,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
@@ -12506,7 +12506,7 @@ ip,source_count,sources
 103.112.175.13,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 103.112.175.20,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.112.175.27,1,dominion2-reverse-engineering-iocs
-103.112.175.33,1,csirt-knf-ai-offensive-panels
+103.112.175.33,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.112.175.37,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.112.175.39,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.112.175.52,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
@@ -12621,7 +12621,7 @@ ip,source_count,sources
 103.119.15.134,1,rasmuswiegman-public-lists
 103.119.15.155,1,auss-knf-ioc-blocklist
 103.119.16.35,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-103.119.17.33,1,csirt-knf-ai-offensive-panels
+103.119.17.33,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.119.17.38,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 103.119.17.46,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.119.17.71,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
@@ -12675,7 +12675,7 @@ ip,source_count,sources
 103.143.81.207,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.143.81.226,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.143.231.1,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-103.143.238.12,1,csirt-knf-ai-offensive-panels
+103.143.238.12,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.144.29.20,1,auss-knf-ioc-blocklist
 103.144.139.185,1,auss-knf-ioc-blocklist
 103.144.241.112,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -12754,7 +12754,7 @@ ip,source_count,sources
 103.160.37.23,1,auss-knf-ioc-blocklist
 103.160.37.145,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.160.76.54,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-103.160.213.195,1,csirt-knf-ai-offensive-panels
+103.160.213.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.161.27.32,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 103.161.34.37,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.163.72.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -12825,7 +12825,7 @@ ip,source_count,sources
 103.212.98.189,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.212.98.190,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.212.186.87,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
-103.212.186.245,1,csirt-knf-ai-offensive-panels
+103.212.186.245,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.212.187.190,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.212.187.220,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.213.244.235,1,rasmuswiegman-public-lists
@@ -12882,7 +12882,7 @@ ip,source_count,sources
 103.226.154.186,1,auss-knf-ioc-blocklist
 103.228.64.209,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.230.14.10,1,auss-knf-ioc-blocklist
-103.230.15.18,1,csirt-knf-ai-offensive-panels
+103.230.15.18,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.230.15.254,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 103.231.14.193,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 103.231.56.138,1,auss-knf-ioc-blocklist
@@ -12898,8 +12898,8 @@ ip,source_count,sources
 103.231.172.181,1,rasmuswiegman-public-lists
 103.231.172.182,1,rasmuswiegman-public-lists
 103.232.93.45,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-103.233.8.168,1,csirt-knf-ai-offensive-panels
-103.233.8.169,1,csirt-knf-ai-offensive-panels
+103.233.8.168,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+103.233.8.169,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.233.80.237,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 103.233.129.75,1,auss-knf-ioc-blocklist
 103.233.252.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -13000,7 +13000,7 @@ ip,source_count,sources
 104.164.55.188,1,auss-knf-ioc-blocklist
 104.166.88.10,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 104.167.16.29,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-104.167.65.138,1,csirt-knf-ai-offensive-panels
+104.167.65.138,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.167.65.140,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.167.65.142,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.168.38.153,1,rasmuswiegman-public-lists
@@ -13030,7 +13030,7 @@ ip,source_count,sources
 104.204.71.223,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.204.71.224,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 104.204.71.225,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
-104.204.221.28,1,csirt-knf-ai-offensive-panels
+104.204.221.28,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.206.91.2,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.206.91.3,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.206.91.4,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -13057,7 +13057,7 @@ ip,source_count,sources
 104.208.118.96,1,auss-knf-ioc-blocklist
 104.218.49.235,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.218.100.13,1,dominion2-reverse-engineering-iocs
-104.218.100.163,1,csirt-knf-ai-offensive-panels
+104.218.100.163,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.219.234.138,1,dominion2-reverse-engineering-iocs
 104.219.250.126,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.223.55.96,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -13093,7 +13093,7 @@ ip,source_count,sources
 104.233.203.81,1,auss-knf-ioc-blocklist
 104.233.203.90,1,auss-knf-ioc-blocklist
 104.233.205.13,1,auss-knf-ioc-blocklist
-104.233.205.42,1,csirt-knf-ai-offensive-panels
+104.233.205.42,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.233.207.12,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.233.207.18,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.233.217.155,1,rasmuswiegman-public-lists
@@ -13107,8 +13107,8 @@ ip,source_count,sources
 104.234.124.163,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.234.167.17,1,auss-knf-ioc-blocklist
 104.234.167.55,1,rasmuswiegman-public-lists
-104.234.167.61,1,csirt-knf-ai-offensive-panels
-104.234.167.128,1,csirt-knf-ai-offensive-panels
+104.234.167.61,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+104.234.167.128,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.234.167.237,1,auss-knf-ioc-blocklist
 104.234.172.5,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.234.172.58,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -13119,15 +13119,15 @@ ip,source_count,sources
 104.234.177.203,1,auss-knf-ioc-blocklist
 104.234.194.154,1,rasmuswiegman-public-lists
 104.234.240.244,1,rasmuswiegman-public-lists
-104.236.101.186,1,csirt-knf-ai-offensive-panels
-104.237.5.125,1,csirt-knf-ai-offensive-panels
+104.236.101.186,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+104.237.5.125,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.237.217.175,1,auss-knf-ioc-blocklist
 104.238.35.189,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.238.57.184,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 104.238.134.200,1,rasmuswiegman-public-lists
 104.239.66.47,1,rasmuswiegman-public-lists
 104.239.66.230,1,rasmuswiegman-public-lists
-104.243.39.21,1,csirt-knf-ai-offensive-panels
+104.243.39.21,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.243.242.170,1,auss-knf-ioc-blocklist
 104.244.89.208,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 104.244.89.232,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -13174,7 +13174,7 @@ ip,source_count,sources
 104.251.181.197,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 104.251.182.159,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 104.252.19.12,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-104.253.79.75,1,csirt-knf-ai-offensive-panels
+104.253.79.75,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 104.253.79.155,1,auss-knf-ioc-blocklist
 104.253.124.66,1,auss-knf-ioc-blocklist
 104.253.124.67,1,auss-knf-ioc-blocklist
@@ -13435,7 +13435,7 @@ ip,source_count,sources
 106.54.203.98,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 106.54.213.252,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 106.54.218.129,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-106.54.222.125,1,csirt-knf-ai-offensive-panels
+106.54.222.125,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 106.54.240.229,1,auss-knf-ioc-blocklist
 106.55.11.39,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 106.55.13.72,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -13476,7 +13476,7 @@ ip,source_count,sources
 107.148.79.1,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 107.148.118.187,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.148.152.91,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-107.148.153.120,1,csirt-knf-ai-offensive-panels
+107.148.153.120,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.148.158.91,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 107.148.220.153,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 107.148.225.227,1,auss-knf-ioc-blocklist
@@ -13490,7 +13490,7 @@ ip,source_count,sources
 107.149.8.185,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 107.149.30.132,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.33.49,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-107.149.65.140,1,csirt-knf-ai-offensive-panels
+107.149.65.140,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.70.103,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 107.149.70.111,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 107.149.70.117,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -13537,7 +13537,7 @@ ip,source_count,sources
 107.149.143.216,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.143.217,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.143.218,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-107.149.151.144,1,csirt-knf-ai-offensive-panels
+107.149.151.144,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.158.203,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.158.204,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 107.149.158.205,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -13744,7 +13744,7 @@ ip,source_count,sources
 109.73.173.185,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 109.73.198.36,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 109.104.155.59,1,auss-knf-ioc-blocklist
-109.107.185.130,1,csirt-knf-ai-offensive-panels
+109.107.185.130,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 109.109.165.107,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 109.110.40.142,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 109.110.170.83,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -13891,7 +13891,7 @@ ip,source_count,sources
 111.228.57.15,1,auss-knf-ioc-blocklist
 111.228.60.35,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 111.228.61.134,1,auss-knf-ioc-blocklist
-111.228.62.208,1,csirt-knf-ai-offensive-panels
+111.228.62.208,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 111.228.63.252,1,rasmuswiegman-public-lists
 111.229.7.91,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 111.229.144.163,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -13948,8 +13948,8 @@ ip,source_count,sources
 112.123.132.88,1,auss-knf-ioc-blocklist
 112.123.133.82,1,auss-knf-ioc-blocklist
 112.123.142.203,1,auss-knf-ioc-blocklist
-112.124.42.247,1,csirt-knf-ai-offensive-panels
-112.126.75.236,1,csirt-knf-ai-offensive-panels
+112.124.42.247,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+112.126.75.236,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 112.126.79.198,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 112.126.84.212,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 112.132.0.65,1,auss-knf-ioc-blocklist
@@ -14104,7 +14104,7 @@ ip,source_count,sources
 115.29.239.68,1,rasmuswiegman-public-lists
 115.29.242.50,1,auss-knf-ioc-blocklist
 115.42.60.185,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-115.51.76.107,1,csirt-knf-ai-offensive-panels
+115.51.76.107,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 115.54.171.112,1,auss-knf-ioc-blocklist
 115.59.16.140,1,auss-knf-ioc-blocklist
 115.59.20.72,1,auss-knf-ioc-blocklist
@@ -14116,7 +14116,7 @@ ip,source_count,sources
 115.120.236.115,1,auss-knf-ioc-blocklist
 115.120.247.73,1,rasmuswiegman-public-lists
 115.140.32.165,1,auss-knf-ioc-blocklist
-115.146.126.125,1,csirt-knf-ai-offensive-panels
+115.146.126.125,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 115.159.5.155,1,rasmuswiegman-public-lists
 115.159.24.106,1,auss-knf-ioc-blocklist
 115.159.33.118,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -14192,7 +14192,7 @@ ip,source_count,sources
 117.50.91.205,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 117.50.91.212,1,auss-knf-ioc-blocklist
 117.50.173.229,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-117.50.178.56,1,csirt-knf-ai-offensive-panels
+117.50.178.56,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 117.50.187.123,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 117.50.190.42,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 117.50.192.54,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -14251,7 +14251,7 @@ ip,source_count,sources
 117.78.2.10,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 117.80.212.134,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 117.84.18.205,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-117.84.182.214,1,csirt-knf-ai-offensive-panels
+117.84.182.214,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 117.88.244.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 117.216.127.231,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 118.24.31.171,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -14281,7 +14281,7 @@ ip,source_count,sources
 118.31.185.50,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 118.31.248.91,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 118.39.0.185,1,auss-knf-ioc-blocklist
-118.74.62.108,1,csirt-knf-ai-offensive-panels
+118.74.62.108,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 118.74.127.46,1,auss-knf-ioc-blocklist
 118.74.127.49,1,auss-knf-ioc-blocklist
 118.74.127.248,1,auss-knf-ioc-blocklist
@@ -14393,7 +14393,7 @@ ip,source_count,sources
 118.178.106.134,1,auss-knf-ioc-blocklist
 118.178.184.175,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 118.178.231.189,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-118.184.172.1,1,csirt-knf-ai-offensive-panels
+118.184.172.1,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 118.193.45.89,1,rasmuswiegman-public-lists
 118.193.45.148,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 118.194.233.91,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -14592,7 +14592,7 @@ ip,source_count,sources
 120.79.216.212,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 120.79.255.24,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 120.92.140.31,1,rasmuswiegman-public-lists
-120.181.239.83,1,csirt-knf-ai-offensive-panels
+120.181.239.83,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 120.220.12.208,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 120.255.34.10,1,rasmuswiegman-public-lists
 121.4.90.138,1,auss-knf-ioc-blocklist
@@ -14768,7 +14768,7 @@ ip,source_count,sources
 123.136.92.221,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 123.170.134.9,1,auss-knf-ioc-blocklist
 123.170.134.27,1,rasmuswiegman-public-lists
-123.170.134.83,1,csirt-knf-ai-offensive-panels
+123.170.134.83,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 123.170.134.95,1,auss-knf-ioc-blocklist
 123.170.134.124,1,auss-knf-ioc-blocklist
 123.170.134.163,1,auss-knf-ioc-blocklist
@@ -14794,7 +14794,7 @@ ip,source_count,sources
 123.207.218.60,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 123.207.233.247,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 123.207.240.11,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-123.253.110.160,1,csirt-knf-ai-offensive-panels
+123.253.110.160,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 123.254.104.248,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 123.254.105.129,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 123.254.105.136,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
@@ -14969,7 +14969,7 @@ ip,source_count,sources
 124.243.186.104,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 124.243.189.69,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 125.20.50.66,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-125.33.196.204,1,csirt-knf-ai-offensive-panels
+125.33.196.204,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 125.34.16.229,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 125.34.21.71,1,rasmuswiegman-public-lists
 125.34.23.31,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -14987,7 +14987,7 @@ ip,source_count,sources
 128.14.230.99,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 128.14.237.240,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 128.59.69.130,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-128.110.219.175,1,csirt-knf-ai-offensive-panels
+128.110.219.175,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 128.241.26.252,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 129.28.119.39,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 129.80.23.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -14996,7 +14996,7 @@ ip,source_count,sources
 129.121.87.93,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 129.121.91.36,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 129.121.126.121,1,auss-knf-ioc-blocklist
-129.121.134.194,1,csirt-knf-ai-offensive-panels
+129.121.134.194,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 129.121.136.234,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 129.121.163.162,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 129.121.187.41,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15029,7 +15029,7 @@ ip,source_count,sources
 129.204.18.247,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 129.204.34.61,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 129.204.35.202,1,rasmuswiegman-public-lists
-129.204.47.139,1,csirt-knf-ai-offensive-panels
+129.204.47.139,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 129.204.61.190,1,auss-knf-ioc-blocklist
 129.204.131.25,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 129.204.149.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15336,7 +15336,7 @@ ip,source_count,sources
 130.94.20.138,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 130.94.20.162,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 130.94.20.198,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-130.94.21.244,1,csirt-knf-ai-offensive-panels
+130.94.21.244,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 130.94.22.61,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 130.94.24.38,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 130.94.29.151,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -15361,7 +15361,7 @@ ip,source_count,sources
 130.94.41.108,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 130.94.41.140,1,auss-knf-ioc-blocklist
 130.94.42.120,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-130.94.42.152,1,csirt-knf-ai-offensive-panels
+130.94.42.152,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 130.94.43.78,1,auss-knf-ioc-blocklist
 130.94.44.45,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 130.94.45.16,1,rasmuswiegman-public-lists
@@ -15407,8 +15407,8 @@ ip,source_count,sources
 130.210.114.34,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 130.210.116.186,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 131.123.39.73,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-131.143.181.238,1,csirt-knf-ai-offensive-panels
-131.162.120.14,1,csirt-knf-ai-offensive-panels
+131.143.181.238,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+131.162.120.14,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 131.162.120.39,1,auss-knf-ioc-blocklist
 131.162.121.13,1,auss-knf-ioc-blocklist
 131.162.121.79,1,auss-knf-ioc-blocklist
@@ -15436,7 +15436,7 @@ ip,source_count,sources
 132.145.90.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 132.145.160.113,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 132.145.161.162,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-132.148.72.235,1,csirt-knf-ai-offensive-panels
+132.148.72.235,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 132.226.2.130,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 132.226.3.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 132.226.7.247,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -15463,7 +15463,7 @@ ip,source_count,sources
 134.122.132.45,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.132.60,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 134.122.132.64,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-134.122.132.74,1,csirt-knf-ai-offensive-panels
+134.122.132.74,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.132.81,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.132.84,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 134.122.132.104,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -15518,7 +15518,7 @@ ip,source_count,sources
 134.122.168.212,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.169.32,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.169.110,1,auss-knf-ioc-blocklist
-134.122.170.97,1,csirt-knf-ai-offensive-panels
+134.122.170.97,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.173.16,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.173.26,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.173.34,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15540,11 +15540,11 @@ ip,source_count,sources
 134.122.174.208,1,dominion2-reverse-engineering-iocs
 134.122.174.210,1,auss-knf-ioc-blocklist
 134.122.182.16,1,rasmuswiegman-public-lists
-134.122.182.68,1,csirt-knf-ai-offensive-panels
+134.122.182.68,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.187.26,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 134.122.189.6,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.189.14,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-134.122.189.23,1,csirt-knf-ai-offensive-panels
+134.122.189.23,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.122.189.30,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.189.38,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 134.122.189.104,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15616,7 +15616,7 @@ ip,source_count,sources
 134.175.150.166,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 134.175.151.226,1,rasmuswiegman-public-lists
 134.175.188.122,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-134.175.230.223,1,csirt-knf-ai-offensive-panels
+134.175.230.223,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.175.236.45,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 134.175.246.11,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 134.185.84.55,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -15642,7 +15642,7 @@ ip,source_count,sources
 135.125.196.13,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 135.126.192.34,1,auss-knf-ioc-blocklist
 135.126.197.214,1,auss-knf-ioc-blocklist
-135.126.234.97,1,csirt-knf-ai-offensive-panels
+135.126.234.97,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 135.136.4.199,1,rasmuswiegman-public-lists
 135.136.10.14,1,auss-knf-ioc-blocklist
 135.136.10.212,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -15689,7 +15689,7 @@ ip,source_count,sources
 136.86.179.31,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 136.87.175.89,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 136.90.0.174,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-136.110.19.209,1,csirt-knf-ai-offensive-panels
+136.110.19.209,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 136.110.116.72,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 136.111.31.167,1,auss-knf-ioc-blocklist
 136.111.83.0,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15714,7 +15714,7 @@ ip,source_count,sources
 136.244.110.247,1,rasmuswiegman-public-lists
 136.244.118.85,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 136.248.71.247,1,auss-knf-ioc-blocklist
-136.248.122.106,1,csirt-knf-ai-offensive-panels
+136.248.122.106,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 137.23.25.59,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 137.23.38.98,1,auss-knf-ioc-blocklist
 137.74.43.214,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -15722,11 +15722,11 @@ ip,source_count,sources
 137.175.16.27,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 137.175.16.28,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 137.175.16.29,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-137.175.16.79,1,csirt-knf-ai-offensive-panels
+137.175.16.79,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 137.175.65.187,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 137.175.67.72,1,rasmuswiegman-public-lists
 137.175.71.210,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-137.175.81.52,1,csirt-knf-ai-offensive-panels
+137.175.81.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 137.175.93.149,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 137.175.93.218,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 137.175.93.219,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -16009,14 +16009,14 @@ ip,source_count,sources
 138.249.133.238,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 138.252.80.50,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 138.252.80.73,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-138.252.248.124,1,csirt-knf-ai-offensive-panels
+138.252.248.124,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 138.252.248.129,1,auss-knf-ioc-blocklist
 138.252.248.142,1,auss-knf-ioc-blocklist
 138.252.248.182,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 138.252.248.183,1,auss-knf-ioc-blocklist
-138.252.248.185,1,csirt-knf-ai-offensive-panels
+138.252.248.185,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 138.252.248.186,1,auss-knf-ioc-blocklist
-138.252.248.191,1,csirt-knf-ai-offensive-panels
+138.252.248.191,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 138.252.248.221,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 138.252.248.226,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 138.252.248.233,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -16029,7 +16029,7 @@ ip,source_count,sources
 139.9.55.234,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 139.9.119.113,1,auss-knf-ioc-blocklist
 139.9.143.50,1,auss-knf-ioc-blocklist
-139.28.168.22,1,csirt-knf-ai-offensive-panels
+139.28.168.22,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 139.28.240.107,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 139.59.2.11,1,rasmuswiegman-public-lists
 139.59.5.225,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -16047,7 +16047,7 @@ ip,source_count,sources
 139.84.215.68,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 139.84.215.214,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 139.84.216.87,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-139.84.236.173,1,csirt-knf-ai-offensive-panels
+139.84.236.173,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 139.99.47.55,1,auss-knf-ioc-blocklist
 139.99.47.220,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 139.99.89.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -16632,7 +16632,7 @@ ip,source_count,sources
 144.31.11.43,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 144.31.34.218,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 144.31.40.146,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-144.31.67.179,1,csirt-knf-ai-offensive-panels
+144.31.67.179,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 144.31.109.247,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 144.31.148.209,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 144.31.157.91,1,auss-knf-ioc-blocklist
@@ -17109,7 +17109,7 @@ ip,source_count,sources
 149.41.207.241,1,auss-knf-ioc-blocklist
 149.41.217.6,1,auss-knf-ioc-blocklist
 149.50.96.18,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
-149.50.159.60,1,csirt-knf-ai-offensive-panels
+149.50.159.60,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 149.56.22.232,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 149.56.99.167,1,auss-knf-ioc-blocklist
 149.56.128.126,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -17414,12 +17414,12 @@ ip,source_count,sources
 151.247.210.210,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 151.247.219.145,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 151.247.228.243,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-151.247.228.244,1,csirt-knf-ai-offensive-panels
-151.247.228.245,1,csirt-knf-ai-offensive-panels
+151.247.228.244,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+151.247.228.245,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 151.247.228.251,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 152.32.135.249,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 152.32.145.24,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-152.32.173.118,1,csirt-knf-ai-offensive-panels
+152.32.173.118,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 152.32.188.239,1,rasmuswiegman-public-lists
 152.32.189.145,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 152.32.190.252,1,auss-knf-ioc-blocklist
@@ -17629,7 +17629,7 @@ ip,source_count,sources
 153.115.9.4,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 153.115.12.6,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 153.115.14.62,1,auss-knf-ioc-blocklist
-153.115.19.99,1,csirt-knf-ai-offensive-panels
+153.115.19.99,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 154.8.139.112,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 154.8.155.23,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 154.8.155.79,1,auss-knf-ioc-blocklist
@@ -17678,7 +17678,7 @@ ip,source_count,sources
 154.12.32.103,1,auss-knf-ioc-blocklist
 154.12.32.108,1,auss-knf-ioc-blocklist
 154.12.38.85,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-154.12.38.96,1,csirt-knf-ai-offensive-panels
+154.12.38.96,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 154.12.41.233,1,rasmuswiegman-public-lists
 154.12.50.116,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 154.12.50.191,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -17988,7 +17988,7 @@ ip,source_count,sources
 154.81.35.190,1,auss-knf-ioc-blocklist
 154.81.36.144,1,auss-knf-ioc-blocklist
 154.81.37.112,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-154.81.37.239,1,csirt-knf-ai-offensive-panels
+154.81.37.239,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 154.81.140.101,1,auss-knf-ioc-blocklist
 154.81.140.179,1,auss-knf-ioc-blocklist
 154.81.161.46,1,auss-knf-ioc-blocklist
@@ -18076,7 +18076,7 @@ ip,source_count,sources
 154.95.24.169,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 154.193.194.207,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 154.194.253.45,1,auss-knf-ioc-blocklist
-154.194.255.126,1,csirt-knf-ai-offensive-panels
+154.194.255.126,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 154.197.6.198,1,auss-knf-ioc-blocklist
 154.197.7.196,1,auss-knf-ioc-blocklist
 154.197.154.3,1,rasmuswiegman-public-lists
@@ -18571,7 +18571,7 @@ ip,source_count,sources
 156.233.236.193,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 156.233.237.43,1,auss-knf-ioc-blocklist
 156.233.237.140,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-156.233.237.163,1,csirt-knf-ai-offensive-panels
+156.233.237.163,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.233.237.170,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 156.234.15.34,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 156.234.15.35,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -18805,11 +18805,11 @@ ip,source_count,sources
 156.238.124.230,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 156.238.125.139,1,auss-knf-ioc-blocklist
 156.238.126.241,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
-156.238.127.142,1,csirt-knf-ai-offensive-panels
+156.238.127.142,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.238.127.229,1,auss-knf-ioc-blocklist
 156.238.135.99,1,auss-knf-ioc-blocklist
 156.238.224.161,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-156.238.225.40,1,csirt-knf-ai-offensive-panels
+156.238.225.40,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.238.227.151,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 156.238.228.118,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 156.238.229.61,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -18818,7 +18818,7 @@ ip,source_count,sources
 156.238.230.48,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.238.230.153,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.238.230.154,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-156.238.233.122,1,csirt-knf-ai-offensive-panels
+156.238.233.122,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 156.238.235.191,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 156.238.238.19,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 156.238.238.90,1,rasmuswiegman-public-lists
@@ -18990,7 +18990,7 @@ ip,source_count,sources
 157.230.245.84,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 157.230.253.127,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 157.245.11.114,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-157.245.45.41,1,csirt-knf-ai-offensive-panels
+157.245.45.41,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 157.245.115.168,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 157.245.145.236,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 157.245.151.128,1,rasmuswiegman-public-lists
@@ -19147,14 +19147,14 @@ ip,source_count,sources
 160.202.65.245,1,auss-knf-ioc-blocklist
 160.202.114.69,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
 160.202.114.78,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-160.202.133.132,1,csirt-knf-ai-offensive-panels
+160.202.133.132,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 160.202.230.95,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 160.202.230.97,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 160.202.230.98,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 160.202.230.105,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 160.202.230.106,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 160.202.231.113,1,rasmuswiegman-public-lists
-160.202.240.229,2,csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
+160.202.240.229,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 160.202.253.78,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 160.202.254.36,1,auss-knf-ioc-blocklist
 160.211.45.32,1,auss-knf-ioc-blocklist
@@ -19420,7 +19420,7 @@ ip,source_count,sources
 162.217.248.165,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 162.219.30.165,1,dominion2-reverse-engineering-iocs
 162.243.17.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-162.243.22.99,1,csirt-knf-ai-offensive-panels
+162.243.22.99,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 162.243.32.138,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 162.243.96.202,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 162.243.121.117,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -19533,7 +19533,7 @@ ip,source_count,sources
 165.154.235.112,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 165.154.235.138,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 165.154.236.93,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-165.154.238.195,1,csirt-knf-ai-offensive-panels
+165.154.238.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 165.154.241.148,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 165.154.241.150,1,auss-knf-ioc-blocklist
 165.154.244.183,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -19666,7 +19666,7 @@ ip,source_count,sources
 167.148.88.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 167.148.88.137,1,rasmuswiegman-public-lists
 167.148.161.8,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-167.148.161.100,1,csirt-knf-ai-offensive-panels
+167.148.161.100,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 167.148.193.39,1,dominion2-reverse-engineering-iocs
 167.148.203.131,1,auss-knf-ioc-blocklist
 167.160.187.18,1,auss-knf-ioc-blocklist
@@ -19711,7 +19711,7 @@ ip,source_count,sources
 168.107.36.228,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 168.107.46.77,1,auss-knf-ioc-blocklist
 168.107.49.6,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-168.107.66.156,1,csirt-knf-ai-offensive-panels
+168.107.66.156,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 168.107.70.56,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 168.107.71.189,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 168.110.13.57,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -19828,7 +19828,7 @@ ip,source_count,sources
 169.58.136.189,1,rasmuswiegman-public-lists
 169.58.140.254,1,rasmuswiegman-public-lists
 169.58.146.76,1,dominion2-reverse-engineering-iocs
-169.58.153.30,1,csirt-knf-ai-offensive-panels
+169.58.153.30,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 169.58.157.168,1,auss-knf-ioc-blocklist
 169.58.157.174,1,auss-knf-ioc-blocklist
 169.58.158.42,1,rasmuswiegman-public-lists
@@ -19848,7 +19848,7 @@ ip,source_count,sources
 169.58.246.127,1,rasmuswiegman-public-lists
 169.58.251.123,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 169.58.251.174,1,auss-knf-ioc-blocklist
-169.128.12.153,1,csirt-knf-ai-offensive-panels
+169.128.12.153,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 169.128.82.121,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 169.150.196.38,1,rasmuswiegman-public-lists
 170.9.6.105,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -19864,7 +19864,7 @@ ip,source_count,sources
 170.64.178.179,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 170.64.186.44,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 170.101.111.132,1,auss-knf-ioc-blocklist
-170.106.0.89,1,csirt-knf-ai-offensive-panels
+170.106.0.89,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 170.106.0.131,1,auss-knf-ioc-blocklist
 170.106.8.128,1,auss-knf-ioc-blocklist
 170.106.10.101,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -19947,7 +19947,7 @@ ip,source_count,sources
 171.213.168.195,1,rasmuswiegman-public-lists
 171.249.84.39,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 171.250.68.68,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-171.253.168.88,1,csirt-knf-ai-offensive-panels
+171.253.168.88,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 172.67.141.111,1,rasmuswiegman-public-lists
 172.67.151.72,1,rasmuswiegman-public-lists
 172.67.163.73,1,rasmuswiegman-public-lists
@@ -20106,7 +20106,7 @@ ip,source_count,sources
 173.242.119.216,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 173.249.7.82,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 173.249.25.166,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-173.249.29.90,1,csirt-knf-ai-offensive-panels
+173.249.29.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 173.249.29.170,1,rasmuswiegman-public-lists
 173.249.35.224,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 173.249.39.238,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -20166,7 +20166,7 @@ ip,source_count,sources
 175.214.55.82,1,auss-knf-ioc-blocklist
 176.9.34.146,1,auss-knf-ioc-blocklist
 176.9.63.44,1,rasmuswiegman-public-lists
-176.9.106.103,1,csirt-knf-ai-offensive-panels
+176.9.106.103,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 176.31.234.8,1,rasmuswiegman-public-lists
 176.34.4.171,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 176.53.158.32,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -20246,7 +20246,7 @@ ip,source_count,sources
 177.4.37.57,2,dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 177.4.80.6,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 177.4.80.16,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-177.4.80.48,1,csirt-knf-ai-offensive-panels
+177.4.80.48,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 177.5.70.2,1,dominion2-reverse-engineering-iocs
 177.5.76.3,1,rasmuswiegman-public-lists
 177.5.76.141,1,rasmuswiegman-public-lists
@@ -20359,7 +20359,7 @@ ip,source_count,sources
 178.128.218.180,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 178.130.47.55,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 178.130.47.80,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-178.140.94.195,1,csirt-knf-ai-offensive-panels
+178.140.94.195,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 178.156.132.188,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 178.156.221.232,1,auss-knf-ioc-blocklist
 178.211.155.65,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -20400,7 +20400,7 @@ ip,source_count,sources
 179.199.199.49,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 179.199.199.61,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 179.199.199.71,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-179.199.199.102,1,csirt-knf-ai-offensive-panels
+179.199.199.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 179.199.199.118,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 179.236.78.125,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 179.236.81.64,1,rasmuswiegman-public-lists
@@ -20522,7 +20522,7 @@ ip,source_count,sources
 182.92.120.198,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 182.92.153.168,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 182.92.160.62,1,rasmuswiegman-public-lists
-182.92.175.61,1,csirt-knf-ai-offensive-panels
+182.92.175.61,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 182.92.185.200,1,auss-knf-ioc-blocklist
 182.92.188.8,1,rasmuswiegman-public-lists
 182.92.189.22,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -20531,7 +20531,7 @@ ip,source_count,sources
 182.117.171.210,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 182.117.172.27,1,auss-knf-ioc-blocklist
 182.124.168.228,1,auss-knf-ioc-blocklist
-182.124.174.180,1,csirt-knf-ai-offensive-panels
+182.124.174.180,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 182.126.192.25,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 182.136.25.157,1,auss-knf-ioc-blocklist
 182.136.87.161,1,auss-knf-ioc-blocklist
@@ -20633,7 +20633,7 @@ ip,source_count,sources
 185.66.91.231,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 185.71.219.248,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.72.146.97,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-185.77.96.104,1,csirt-knf-ai-offensive-panels
+185.77.96.104,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.80.129.178,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 185.82.218.145,1,dominion2-reverse-engineering-iocs
 185.82.218.221,1,rasmuswiegman-public-lists
@@ -20657,7 +20657,7 @@ ip,source_count,sources
 185.95.156.130,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.95.159.54,1,rasmuswiegman-public-lists
 185.95.159.142,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-185.95.159.197,1,csirt-knf-ai-offensive-panels
+185.95.159.197,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.99.97.165,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 185.99.135.74,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 185.99.188.103,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -20709,7 +20709,7 @@ ip,source_count,sources
 185.149.24.159,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 185.153.199.30,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 185.154.154.127,1,rasmuswiegman-public-lists
-185.156.72.18,1,csirt-knf-ai-offensive-panels
+185.156.72.18,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.157.46.102,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.158.251.151,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 185.161.187.38,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -20739,7 +20739,7 @@ ip,source_count,sources
 185.176.252.4,1,rasmuswiegman-public-lists
 185.176.253.13,1,rasmuswiegman-public-lists
 185.176.253.235,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-185.176.254.159,1,csirt-knf-ai-offensive-panels
+185.176.254.159,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.177.72.20,1,auss-knf-ioc-blocklist
 185.177.72.40,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.177.72.42,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -20749,7 +20749,7 @@ ip,source_count,sources
 185.179.154.75,1,auss-knf-ioc-blocklist
 185.179.154.92,1,auss-knf-ioc-blocklist
 185.180.19.79,1,auss-knf-ioc-blocklist
-185.180.204.214,1,csirt-knf-ai-offensive-panels
+185.180.204.214,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.181.61.89,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.181.112.86,1,auss-knf-ioc-blocklist
 185.183.54.8,1,auss-knf-ioc-blocklist
@@ -21001,7 +21001,7 @@ ip,source_count,sources
 185.216.212.184,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 185.218.86.14,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.218.126.246,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-185.220.205.139,1,csirt-knf-ai-offensive-panels
+185.220.205.139,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.224.2.127,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 185.225.114.36,1,auss-knf-ioc-blocklist
 185.227.69.181,1,auss-knf-ioc-blocklist
@@ -21050,7 +21050,7 @@ ip,source_count,sources
 185.246.84.114,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.246.113.11,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.246.189.115,1,auss-knf-ioc-blocklist
-185.246.189.185,1,csirt-knf-ai-offensive-panels
+185.246.189.185,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.248.24.132,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 185.249.198.107,1,auss-knf-ioc-blocklist
 185.250.37.157,1,rasmuswiegman-public-lists
@@ -21550,7 +21550,7 @@ ip,source_count,sources
 188.137.251.83,1,auss-knf-ioc-blocklist
 188.165.130.37,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 188.165.221.228,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-188.165.224.159,1,csirt-knf-ai-offensive-panels
+188.165.224.159,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 188.166.59.229,1,rasmuswiegman-public-lists
 188.166.109.60,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 188.166.167.157,1,rasmuswiegman-public-lists
@@ -21736,7 +21736,7 @@ ip,source_count,sources
 189.31.39.105,1,dominion2-reverse-engineering-iocs
 189.31.46.10,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 189.31.97.177,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-189.49.88.43,1,csirt-knf-ai-offensive-panels
+189.49.88.43,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 189.68.109.71,1,auss-knf-ioc-blocklist
 189.73.129.253,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 189.105.61.140,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -21778,7 +21778,7 @@ ip,source_count,sources
 189.105.117.109,1,auss-knf-ioc-blocklist
 189.105.117.130,1,auss-knf-ioc-blocklist
 189.105.117.200,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-189.110.180.90,1,csirt-knf-ai-offensive-panels
+189.110.180.90,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 190.30.199.222,1,auss-knf-ioc-blocklist
 190.102.41.233,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 190.102.42.20,1,auss-knf-ioc-blocklist
@@ -21853,7 +21853,7 @@ ip,source_count,sources
 191.40.46.50,1,auss-knf-ioc-blocklist
 191.40.46.83,1,auss-knf-ioc-blocklist
 191.40.47.77,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-191.40.47.206,1,csirt-knf-ai-offensive-panels
+191.40.47.206,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.44.64.2,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.44.109.26,1,rasmuswiegman-public-lists
 191.44.114.44,1,rasmuswiegman-public-lists
@@ -21870,8 +21870,8 @@ ip,source_count,sources
 191.124.1.184,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.124.1.185,1,auss-knf-ioc-blocklist
 191.124.1.186,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-191.124.1.187,1,csirt-knf-ai-offensive-panels
-191.124.3.206,1,csirt-knf-ai-offensive-panels
+191.124.1.187,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+191.124.3.206,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.124.5.20,1,rasmuswiegman-public-lists
 191.124.63.160,1,auss-knf-ioc-blocklist
 191.124.123.78,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -21912,7 +21912,7 @@ ip,source_count,sources
 191.217.250.83,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 191.217.250.237,1,auss-knf-ioc-blocklist
 191.218.224.71,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-191.222.33.142,1,csirt-knf-ai-offensive-panels
+191.222.33.142,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.222.39.248,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 191.223.33.24,1,rasmuswiegman-public-lists
 191.223.33.86,1,rasmuswiegman-public-lists
@@ -22010,7 +22010,7 @@ ip,source_count,sources
 192.163.172.112,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 192.163.172.198,1,auss-knf-ioc-blocklist
 192.163.172.202,1,auss-knf-ioc-blocklist
-192.163.172.243,1,csirt-knf-ai-offensive-panels
+192.163.172.243,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 192.163.173.6,1,auss-knf-ioc-blocklist
 192.163.173.13,1,auss-knf-ioc-blocklist
 192.186.63.40,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -22136,7 +22136,7 @@ ip,source_count,sources
 192.238.253.228,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
 192.241.102.190,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 192.241.120.176,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-192.241.150.87,1,csirt-knf-ai-offensive-panels
+192.241.150.87,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 192.241.166.65,1,auss-knf-ioc-blocklist
 192.241.251.216,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 192.248.185.3,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -22222,7 +22222,7 @@ ip,source_count,sources
 193.111.117.98,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 193.111.117.137,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 193.111.204.2,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-193.111.205.129,1,csirt-knf-ai-offensive-panels
+193.111.205.129,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 193.112.19.66,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 193.112.95.125,1,rasmuswiegman-public-lists
 193.112.176.210,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -22428,7 +22428,7 @@ ip,source_count,sources
 194.34.254.252,1,auss-knf-ioc-blocklist
 194.34.254.253,1,auss-knf-ioc-blocklist
 194.34.254.254,1,auss-knf-ioc-blocklist
-194.35.120.22,1,csirt-knf-ai-offensive-panels
+194.35.120.22,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 194.35.226.128,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 194.53.136.40,1,rasmuswiegman-public-lists
 194.59.30.207,1,rasmuswiegman-public-lists
@@ -22580,7 +22580,7 @@ ip,source_count,sources
 195.177.94.193,1,rasmuswiegman-public-lists
 195.177.94.233,1,rasmuswiegman-public-lists
 195.178.110.32,1,rasmuswiegman-public-lists
-195.178.110.40,1,csirt-knf-ai-offensive-panels
+195.178.110.40,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 195.178.110.54,1,rasmuswiegman-public-lists
 195.178.110.84,1,auss-knf-ioc-blocklist
 195.178.110.193,1,rasmuswiegman-public-lists
@@ -22622,7 +22622,7 @@ ip,source_count,sources
 198.2.206.106,1,auss-knf-ioc-blocklist
 198.2.206.111,1,auss-knf-ioc-blocklist
 198.2.206.118,1,auss-knf-ioc-blocklist
-198.2.209.64,1,csirt-knf-ai-offensive-panels
+198.2.209.64,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.2.227.205,1,auss-knf-ioc-blocklist
 198.2.227.208,1,auss-knf-ioc-blocklist
 198.2.227.211,1,auss-knf-ioc-blocklist
@@ -22692,40 +22692,40 @@ ip,source_count,sources
 198.44.177.180,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 198.44.177.182,1,auss-knf-ioc-blocklist
 198.44.178.252,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-198.44.179.88,1,csirt-knf-ai-offensive-panels
+198.44.179.88,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.179.90,1,rasmuswiegman-public-lists
 198.44.179.238,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 198.44.181.140,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 198.44.182.145,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 198.44.182.179,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.182.209,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
-198.44.237.34,1,csirt-knf-ai-offensive-panels
-198.44.237.35,1,csirt-knf-ai-offensive-panels
-198.44.237.36,1,csirt-knf-ai-offensive-panels
-198.44.237.37,1,csirt-knf-ai-offensive-panels
-198.44.237.38,1,csirt-knf-ai-offensive-panels
-198.44.237.39,1,csirt-knf-ai-offensive-panels
-198.44.237.46,1,csirt-knf-ai-offensive-panels
-198.44.237.47,1,csirt-knf-ai-offensive-panels
-198.44.237.49,1,csirt-knf-ai-offensive-panels
-198.44.237.50,1,csirt-knf-ai-offensive-panels
+198.44.237.34,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.35,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.36,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.37,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.38,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.39,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.46,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.47,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.49,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.50,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.237.51,1,auss-knf-ioc-blocklist
-198.44.237.52,1,csirt-knf-ai-offensive-panels
-198.44.237.53,1,csirt-knf-ai-offensive-panels
+198.44.237.52,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.237.54,1,auss-knf-ioc-blocklist
-198.44.237.55,1,csirt-knf-ai-offensive-panels
-198.44.237.56,1,csirt-knf-ai-offensive-panels
-198.44.237.57,1,csirt-knf-ai-offensive-panels
-198.44.237.58,1,csirt-knf-ai-offensive-panels
-198.44.237.59,1,csirt-knf-ai-offensive-panels
-198.44.237.60,1,csirt-knf-ai-offensive-panels
-198.44.237.61,1,csirt-knf-ai-offensive-panels
-198.44.237.62,1,csirt-knf-ai-offensive-panels
-198.44.237.170,1,csirt-knf-ai-offensive-panels
+198.44.237.55,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.56,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.57,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.58,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.59,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.60,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.61,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.62,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
+198.44.237.170,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.237.172,1,auss-knf-ioc-blocklist
 198.44.237.183,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.44.237.188,1,auss-knf-ioc-blocklist
-198.44.237.190,1,csirt-knf-ai-offensive-panels
+198.44.237.190,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.46.84.251,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.46.149.104,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 198.46.182.189,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -22791,7 +22791,7 @@ ip,source_count,sources
 198.244.143.183,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.244.176.160,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.244.216.51,1,rasmuswiegman-public-lists
-198.245.4.146,1,csirt-knf-ai-offensive-panels
+198.245.4.146,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 198.247.0.146,1,auss-knf-ioc-blocklist
 198.251.84.26,1,auss-knf-ioc-blocklist
 198.251.84.133,1,auss-knf-ioc-blocklist
@@ -22802,7 +22802,7 @@ ip,source_count,sources
 198.251.91.10,1,auss-knf-ioc-blocklist
 199.7.140.65,1,auss-knf-ioc-blocklist
 199.10.64.235,1,auss-knf-ioc-blocklist
-199.19.76.231,1,csirt-knf-ai-offensive-panels
+199.19.76.231,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 199.38.181.54,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 199.47.242.65,1,rasmuswiegman-public-lists
 199.47.242.104,1,rasmuswiegman-public-lists
@@ -23043,7 +23043,7 @@ ip,source_count,sources
 200.222.234.88,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 200.234.113.36,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 201.4.75.2,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-201.4.75.80,1,csirt-knf-ai-offensive-panels
+201.4.75.80,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 201.7.16.166,1,auss-knf-ioc-blocklist
 201.7.17.17,1,auss-knf-ioc-blocklist
 201.8.89.77,1,auss-knf-ioc-blocklist
@@ -23308,7 +23308,7 @@ ip,source_count,sources
 204.12.224.50,1,auss-knf-ioc-blocklist
 204.12.227.96,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 204.12.231.242,1,auss-knf-ioc-blocklist
-204.12.245.180,1,csirt-knf-ai-offensive-panels
+204.12.245.180,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 204.44.66.81,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 204.44.67.148,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 204.44.74.44,1,auss-knf-ioc-blocklist
@@ -23570,14 +23570,14 @@ ip,source_count,sources
 206.187.213.129,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.187.213.145,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 206.187.214.53,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-206.187.214.182,1,csirt-knf-ai-offensive-panels
+206.187.214.182,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.187.215.142,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 206.187.215.173,1,auss-knf-ioc-blocklist
 206.187.215.210,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 206.187.217.96,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.187.217.102,1,auss-knf-ioc-blocklist
 206.187.217.237,1,auss-knf-ioc-blocklist
-206.187.218.23,1,csirt-knf-ai-offensive-panels
+206.187.218.23,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.187.218.179,1,auss-knf-ioc-blocklist
 206.187.219.39,1,auss-knf-ioc-blocklist
 206.187.219.116,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -23596,7 +23596,7 @@ ip,source_count,sources
 206.206.77.112,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.206.78.31,1,auss-knf-ioc-blocklist
 206.206.78.68,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs
-206.206.123.187,1,csirt-knf-ai-offensive-panels
+206.206.123.187,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.206.123.217,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 206.206.125.239,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.217.136.201,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
@@ -23615,7 +23615,7 @@ ip,source_count,sources
 206.238.178.66,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 206.245.132.132,1,rasmuswiegman-public-lists
 206.245.153.143,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
-206.245.165.75,1,csirt-knf-ai-offensive-panels
+206.245.165.75,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 206.245.165.126,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 207.5.194.203,1,auss-knf-ioc-blocklist
 207.5.207.224,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -23654,7 +23654,7 @@ ip,source_count,sources
 207.180.194.65,1,rasmuswiegman-public-lists
 207.180.206.222,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 207.180.209.110,1,rasmuswiegman-public-lists
-207.180.219.248,1,csirt-knf-ai-offensive-panels
+207.180.219.248,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 207.180.245.37,1,rasmuswiegman-public-lists
 207.180.248.223,1,rasmuswiegman-public-lists
 207.180.249.248,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
@@ -24035,7 +24035,7 @@ ip,source_count,sources
 216.173.65.67,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 216.173.65.72,1,auss-knf-ioc-blocklist
 216.173.65.111,4,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
-216.173.66.141,1,csirt-knf-ai-offensive-panels
+216.173.66.141,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 216.173.66.173,1,auss-knf-ioc-blocklist
 216.176.238.209,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 216.185.57.67,1,rasmuswiegman-public-lists
@@ -24064,7 +24064,7 @@ ip,source_count,sources
 216.245.184.218,1,rasmuswiegman-public-lists
 216.245.202.221,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 216.250.96.71,2,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs
-216.250.104.39,1,csirt-knf-ai-offensive-panels
+216.250.104.39,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 216.250.107.200,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 216.250.248.208,3,auss-knf-ioc-blocklist;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 216.250.252.200,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -24128,7 +24128,7 @@ ip,source_count,sources
 217.69.167.223,1,auss-knf-ioc-blocklist
 217.69.167.239,1,auss-knf-ioc-blocklist
 217.69.174.36,1,auss-knf-ioc-blocklist
-217.69.174.54,1,csirt-knf-ai-offensive-panels
+217.69.174.54,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 217.69.174.140,4,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;dominion2-reverse-engineering-iocs;rasmuswiegman-public-lists
 217.69.174.160,2,auss-knf-ioc-blocklist;rasmuswiegman-public-lists
 217.76.54.42,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
@@ -24226,9 +24226,9 @@ ip,source_count,sources
 221.128.252.148,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 221.128.252.149,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 221.128.252.153,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-221.128.252.175,1,csirt-knf-ai-offensive-panels
+221.128.252.175,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 221.128.252.176,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
-221.128.252.178,1,csirt-knf-ai-offensive-panels
+221.128.252.178,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 221.128.252.237,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
 221.128.252.242,2,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels
 221.128.252.244,3,auss-knf-ioc-blocklist;csirt-knf-ai-offensive-panels;rasmuswiegman-public-lists
